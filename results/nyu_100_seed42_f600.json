@@ -1,0 +1,3650 @@
+[
+  {
+    "idx": 1408,
+    "category": "bright",
+    "frame_shape": [
+      640,
+      480
+    ],
+    "num_detections": 3,
+    "metrics": {
+      "rmse_normalized": 95.22968292236328,
+      "mae_normalized": 69.72138214111328,
+      "delta_1_25": 15.400390624999998,
+      "delta_2_1_5625": 29.042317708333332,
+      "delta_3_1_953": 40.729166666666664
+    },
+    "object_errors": [
+      {
+        "det_dist_ft": 4.7368421052631575,
+        "gt_dist_ft": 4.471139318761826,
+        "abs_error": 0.2657027865013317,
+        "rel_error": 0.05942619264543778,
+        "label": "book"
+      },
+      {
+        "det_dist_ft": 5.806451612903226,
+        "gt_dist_ft": 4.0117494109725955,
+        "abs_error": 1.7947022019306305,
+        "rel_error": 0.44736149197701974,
+        "label": "book"
+      },
+      {
+        "det_dist_ft": 7.0588235294117645,
+        "gt_dist_ft": 3.8853124675369264,
+        "abs_error": 3.173511061874838,
+        "rel_error": 0.8167968698503852,
+        "label": "book"
+      }
+    ],
+    "mean_object_abs_error_ft": 1.7446386834356,
+    "mean_object_rel_error": 0.44119485149094756
+  },
+  {
+    "idx": 72,
+    "category": "bright",
+    "frame_shape": [
+      640,
+      480
+    ],
+    "num_detections": 1,
+    "metrics": {
+      "rmse_normalized": 34.89113998413086,
+      "mae_normalized": 28.440540313720703,
+      "delta_1_25": 54.35253906250001,
+      "delta_2_1_5625": 83.1455078125,
+      "delta_3_1_953": 96.94791666666667
+    },
+    "object_errors": [
+      {
+        "det_dist_ft": 3.5294117647058822,
+        "gt_dist_ft": 4.064724409584999,
+        "abs_error": 0.5353126448791166,
+        "rel_error": 0.13169715605240037,
+        "label": "cup"
+      }
+    ],
+    "mean_object_abs_error_ft": 0.5353126448791166,
+    "mean_object_rel_error": 0.13169715605240037
+  },
+  {
+    "idx": 314,
+    "category": "bright",
+    "frame_shape": [
+      640,
+      480
+    ],
+    "num_detections": 3,
+    "metrics": {
+      "rmse_normalized": 75.15670013427734,
+      "mae_normalized": 59.4508056640625,
+      "delta_1_25": 33.111979166666664,
+      "delta_2_1_5625": 53.72786458333333,
+      "delta_3_1_953": 68.8544921875
+    },
+    "object_errors": [
+      {
+        "det_dist_ft": 3.6,
+        "gt_dist_ft": 14.681484912490845,
+        "abs_error": 11.081484912490845,
+        "rel_error": 0.7547931955481452,
+        "label": "book"
+      },
+      {
+        "det_dist_ft": 6.040268456375839,
+        "gt_dist_ft": 6.751696015443802,
+        "abs_error": 0.7114275590679631,
+        "rel_error": 0.10537019993800767,
+        "label": "suitcase"
+      },
+      {
+        "det_dist_ft": 9.72972972972973,
+        "gt_dist_ft": 5.847524422688484,
+        "abs_error": 3.8822053070412457,
+        "rel_error": 0.6639057875463041,
+        "label": "book"
+      }
+    ],
+    "mean_object_abs_error_ft": 5.225039259533351,
+    "mean_object_rel_error": 0.5080230610108191
+  },
+  {
+    "idx": 175,
+    "category": "bright",
+    "frame_shape": [
+      640,
+      480
+    ],
+    "num_detections": 7,
+    "metrics": {
+      "rmse_normalized": 39.79890823364258,
+      "mae_normalized": 31.73179054260254,
+      "delta_1_25": 55.40950520833333,
+      "delta_2_1_5625": 80.8583984375,
+      "delta_3_1_953": 94.265625
+    },
+    "object_errors": [
+      {
+        "det_dist_ft": 16.363636363636363,
+        "gt_dist_ft": 6.384543125076294,
+        "abs_error": 9.979093238560068,
+        "rel_error": 1.5630081969946472,
+        "label": "book"
+      },
+      {
+        "det_dist_ft": 19.88950276243094,
+        "gt_dist_ft": 4.800158141770363,
+        "abs_error": 15.089344620660576,
+        "rel_error": 3.1435098959251,
+        "label": "couch"
+      },
+      {
+        "det_dist_ft": 21.176470588235293,
+        "gt_dist_ft": 6.388794453878402,
+        "abs_error": 14.787676134356891,
+        "rel_error": 2.314626999054546,
+        "label": "book"
+      },
+      {
+        "det_dist_ft": 27.692307692307693,
+        "gt_dist_ft": 6.3789628160285945,
+        "abs_error": 21.3133448762791,
+        "rel_error": 3.3411928382345284,
+        "label": "book"
+      },
+      {
+        "det_dist_ft": 30.0,
+        "gt_dist_ft": 6.352503671951294,
+        "abs_error": 23.647496328048707,
+        "rel_error": 3.7225474473098448,
+        "label": "book"
+      },
+      {
+        "det_dist_ft": 32.72727272727273,
+        "gt_dist_ft": 6.385216610651016,
+        "abs_error": 26.342056116621713,
+        "rel_error": 4.125475723514407,
+        "label": "book"
+      },
+      {
+        "det_dist_ft": 32.72727272727273,
+        "gt_dist_ft": 6.389440953097344,
+        "abs_error": 26.337831774175385,
+        "rel_error": 4.12208704447106,
+        "label": "book"
+      }
+    ],
+    "mean_object_abs_error_ft": 19.64240615552892,
+    "mean_object_rel_error": 3.1903497350720187
+  },
+  {
+    "idx": 193,
+    "category": "bright",
+    "frame_shape": [
+      640,
+      480
+    ],
+    "num_detections": 2,
+    "metrics": {
+      "rmse_normalized": 86.10645294189453,
+      "mae_normalized": 74.2035140991211,
+      "delta_1_25": 18.33203125,
+      "delta_2_1_5625": 33.803385416666664,
+      "delta_3_1_953": 47.453776041666664
+    },
+    "object_errors": [
+      {
+        "det_dist_ft": 8.823529411764707,
+        "gt_dist_ft": 5.716471247987747,
+        "abs_error": 3.1070581637769594,
+        "rel_error": 0.5435272966466286,
+        "label": "refrigerator"
+      },
+      {
+        "det_dist_ft": 19.23076923076923,
+        "gt_dist_ft": 4.937016902923584,
+        "abs_error": 14.293752327845645,
+        "rel_error": 2.8952204557738552,
+        "label": "refrigerator"
+      }
+    ],
+    "mean_object_abs_error_ft": 8.700405245811302,
+    "mean_object_rel_error": 1.719373876210242
+  },
+  {
+    "idx": 294,
+    "category": "bright",
+    "frame_shape": [
+      640,
+      480
+    ],
+    "num_detections": 2,
+    "metrics": {
+      "rmse_normalized": 50.959678649902344,
+      "mae_normalized": 42.47496795654297,
+      "delta_1_25": 27.90625,
+      "delta_2_1_5625": 58.73177083333333,
+      "delta_3_1_953": 90.8466796875
+    },
+    "object_errors": [
+      {
+        "det_dist_ft": 4.098360655737705,
+        "gt_dist_ft": 10.611597504606246,
+        "abs_error": 6.513236848868542,
+        "rel_error": 0.6137847620060314,
+        "label": "refrigerator"
+      },
+      {
+        "det_dist_ft": 9.0,
+        "gt_dist_ft": 9.923526000137329,
+        "abs_error": 0.9235260001373291,
+        "rel_error": 0.0930642999398146,
+        "label": "bottle"
+      }
+    ],
+    "mean_object_abs_error_ft": 3.7183814245029354,
+    "mean_object_rel_error": 0.353424530972923
+  },
+  {
+    "idx": 721,
+    "category": "bright",
+    "frame_shape": [
+      640,
+      480
+    ],
+    "num_detections": 1,
+    "metrics": {
+      "rmse_normalized": 63.774898529052734,
+      "mae_normalized": 50.26688766479492,
+      "delta_1_25": 38.0498046875,
+      "delta_2_1_5625": 56.172200520833336,
+      "delta_3_1_953": 67.2802734375
+    },
+    "object_errors": [
+      {
+        "det_dist_ft": 4.945054945054945,
+        "gt_dist_ft": 7.954895594482422,
+        "abs_error": 3.0098406494274768,
+        "rel_error": 0.3783633127146415,
+        "label": "toilet"
+      }
+    ],
+    "mean_object_abs_error_ft": 3.0098406494274768,
+    "mean_object_rel_error": 0.3783633127146415
+  },
+  {
+    "idx": 461,
+    "category": "bright",
+    "frame_shape": [
+      640,
+      480
+    ],
+    "num_detections": 1,
+    "metrics": {
+      "rmse_normalized": 73.53839111328125,
+      "mae_normalized": 60.23563003540039,
+      "delta_1_25": 17.435546875,
+      "delta_2_1_5625": 36.174479166666664,
+      "delta_3_1_953": 50.61881510416667
+    },
+    "object_errors": [
+      {
+        "det_dist_ft": 4.615384615384615,
+        "gt_dist_ft": 8.80159211602211,
+        "abs_error": 4.1862075006374955,
+        "rel_error": 0.4756193476651877,
+        "label": "chair"
+      }
+    ],
+    "mean_object_abs_error_ft": 4.1862075006374955,
+    "mean_object_rel_error": 0.4756193476651877
+  },
+  {
+    "idx": 684,
+    "category": "bright",
+    "frame_shape": [
+      640,
+      480
+    ],
+    "num_detections": 3,
+    "metrics": {
+      "rmse_normalized": 89.94325256347656,
+      "mae_normalized": 74.390380859375,
+      "delta_1_25": 18.323893229166664,
+      "delta_2_1_5625": 29.590494791666664,
+      "delta_3_1_953": 36.2451171875
+    },
+    "object_errors": [
+      {
+        "det_dist_ft": 2.1226415094339623,
+        "gt_dist_ft": 4.5822632652711865,
+        "abs_error": 2.459621755837224,
+        "rel_error": 0.5367700661109133,
+        "label": "toilet"
+      },
+      {
+        "det_dist_ft": 2.694610778443114,
+        "gt_dist_ft": 4.789539988536835,
+        "abs_error": 2.094929210093721,
+        "rel_error": 0.4373967468916999,
+        "label": "toilet"
+      },
+      {
+        "det_dist_ft": 3.4220532319391634,
+        "gt_dist_ft": 4.709455435562134,
+        "abs_error": 1.2874022036229706,
+        "rel_error": 0.2733654073678059,
+        "label": "toilet"
+      }
+    ],
+    "mean_object_abs_error_ft": 1.9473177231846386,
+    "mean_object_rel_error": 0.4158440734568063
+  },
+  {
+    "idx": 19,
+    "category": "bright",
+    "frame_shape": [
+      640,
+      480
+    ],
+    "num_detections": 3,
+    "metrics": {
+      "rmse_normalized": 44.249595642089844,
+      "mae_normalized": 34.23834228515625,
+      "delta_1_25": 48.026692708333336,
+      "delta_2_1_5625": 64.9482421875,
+      "delta_3_1_953": 76.7001953125
+    },
+    "object_errors": [
+      {
+        "det_dist_ft": 3.75,
+        "gt_dist_ft": 11.206771021490097,
+        "abs_error": 7.456771021490097,
+        "rel_error": 0.6653808672623897,
+        "label": "knife"
+      },
+      {
+        "det_dist_ft": 4.0,
+        "gt_dist_ft": 11.683498685102462,
+        "abs_error": 7.683498685102462,
+        "rel_error": 0.6576367997455789,
+        "label": "knife"
+      },
+      {
+        "det_dist_ft": 5.921052631578948,
+        "gt_dist_ft": 7.120278009347915,
+        "abs_error": 1.1992253777689674,
+        "rel_error": 0.16842395426057166,
+        "label": "chair"
+      }
+    ],
+    "mean_object_abs_error_ft": 5.446498361453842,
+    "mean_object_rel_error": 0.4971472070895134
+  },
+  {
+    "idx": 876,
+    "category": "bright",
+    "frame_shape": [
+      640,
+      480
+    ],
+    "num_detections": 5,
+    "metrics": {
+      "rmse_normalized": 83.8550033569336,
+      "mae_normalized": 63.5913200378418,
+      "delta_1_25": 21.683268229166668,
+      "delta_2_1_5625": 37.178385416666664,
+      "delta_3_1_953": 47.244466145833336
+    },
+    "object_errors": [
+      {
+        "det_dist_ft": 5.7915057915057915,
+        "gt_dist_ft": 8.088136228427887,
+        "abs_error": 2.2966304369220953,
+        "rel_error": 0.2839505136980733,
+        "label": "refrigerator"
+      },
+      {
+        "det_dist_ft": 5.825242718446602,
+        "gt_dist_ft": 17.89928165653229,
+        "abs_error": 12.074038938085685,
+        "rel_error": 0.6745543854649219,
+        "label": "microwave"
+      },
+      {
+        "det_dist_ft": 11.764705882352942,
+        "gt_dist_ft": 13.105835295219421,
+        "abs_error": 1.3411294128664792,
+        "rel_error": 0.10233070862378983,
+        "label": "potted plant"
+      },
+      {
+        "det_dist_ft": 28.571428571428573,
+        "gt_dist_ft": 9.570916800003051,
+        "abs_error": 19.000511771425522,
+        "rel_error": 1.985234243329695,
+        "label": "tv"
+      },
+      {
+        "det_dist_ft": 34.61538461538461,
+        "gt_dist_ft": 9.632888423862457,
+        "abs_error": 24.982496191522156,
+        "rel_error": 2.5934584822591593,
+        "label": "tv"
+      }
+    ],
+    "mean_object_abs_error_ft": 11.938961350164387,
+    "mean_object_rel_error": 1.127905666675128
+  },
+  {
+    "idx": 1300,
+    "category": "bright",
+    "frame_shape": [
+      640,
+      480
+    ],
+    "num_detections": 1,
+    "metrics": {
+      "rmse_normalized": 75.93576049804688,
+      "mae_normalized": 58.05501174926758,
+      "delta_1_25": 17.9580078125,
+      "delta_2_1_5625": 41.575520833333336,
+      "delta_3_1_953": 57.27669270833333
+    },
+    "object_errors": [
+      {
+        "det_dist_ft": 16.0,
+        "gt_dist_ft": 10.67091664346695,
+        "abs_error": 5.329083356533051,
+        "rel_error": 0.49940258504368257,
+        "label": "microwave"
+      }
+    ],
+    "mean_object_abs_error_ft": 5.329083356533051,
+    "mean_object_rel_error": 0.49940258504368257
+  },
+  {
+    "idx": 780,
+    "category": "bright",
+    "frame_shape": [
+      640,
+      480
+    ],
+    "num_detections": 1,
+    "metrics": {
+      "rmse_normalized": 82.1133041381836,
+      "mae_normalized": 66.71979522705078,
+      "delta_1_25": 9.920247395833332,
+      "delta_2_1_5625": 21.986979166666668,
+      "delta_3_1_953": 32.379557291666664
+    },
+    "object_errors": [
+      {
+        "det_dist_ft": 12.631578947368421,
+        "gt_dist_ft": 15.802482487392425,
+        "abs_error": 3.1709035400240033,
+        "rel_error": 0.2006585701046542,
+        "label": "oven"
+      }
+    ],
+    "mean_object_abs_error_ft": 3.1709035400240033,
+    "mean_object_rel_error": 0.2006585701046542
+  },
+  {
+    "idx": 1393,
+    "category": "bright",
+    "frame_shape": [
+      640,
+      480
+    ],
+    "num_detections": 2,
+    "metrics": {
+      "rmse_normalized": 32.22068786621094,
+      "mae_normalized": 24.86384391784668,
+      "delta_1_25": 38.7177734375,
+      "delta_2_1_5625": 73.4912109375,
+      "delta_3_1_953": 82.26985677083334
+    },
+    "object_errors": [
+      {
+        "det_dist_ft": 4.6875,
+        "gt_dist_ft": 5.215328363418579,
+        "abs_error": 0.5278283634185792,
+        "rel_error": 0.10120711998133798,
+        "label": "suitcase"
+      },
+      {
+        "det_dist_ft": 12.5,
+        "gt_dist_ft": 3.636776344027519,
+        "abs_error": 8.863223655972481,
+        "rel_error": 2.437109906559988,
+        "label": "tv"
+      }
+    ],
+    "mean_object_abs_error_ft": 4.695526009695531,
+    "mean_object_rel_error": 1.2691585132706629
+  },
+  {
+    "idx": 210,
+    "category": "bright",
+    "frame_shape": [
+      640,
+      480
+    ],
+    "num_detections": 0,
+    "metrics": {
+      "rmse_normalized": 58.75114822387695,
+      "mae_normalized": 46.94612503051758,
+      "delta_1_25": 24.522135416666664,
+      "delta_2_1_5625": 48.472981770833336,
+      "delta_3_1_953": 65.8896484375
+    },
+    "object_errors": [],
+    "mean_object_abs_error_ft": null,
+    "mean_object_rel_error": null
+  },
+  {
+    "idx": 1338,
+    "category": "bright",
+    "frame_shape": [
+      640,
+      480
+    ],
+    "num_detections": 0,
+    "metrics": {
+      "rmse_normalized": 77.39214324951172,
+      "mae_normalized": 69.98639678955078,
+      "delta_1_25": 8.7890625,
+      "delta_2_1_5625": 11.793294270833334,
+      "delta_3_1_953": 28.674153645833332
+    },
+    "object_errors": [],
+    "mean_object_abs_error_ft": null,
+    "mean_object_rel_error": null
+  },
+  {
+    "idx": 69,
+    "category": "bright",
+    "frame_shape": [
+      640,
+      480
+    ],
+    "num_detections": 2,
+    "metrics": {
+      "rmse_normalized": 55.144325256347656,
+      "mae_normalized": 43.710350036621094,
+      "delta_1_25": 51.927734375,
+      "delta_2_1_5625": 60.83300781249999,
+      "delta_3_1_953": 65.7998046875
+    },
+    "object_errors": [
+      {
+        "det_dist_ft": 3.543307086614173,
+        "gt_dist_ft": 3.9534017809200286,
+        "abs_error": 0.41009469430585543,
+        "rel_error": 0.10373210643174723,
+        "label": "person"
+      },
+      {
+        "det_dist_ft": 10.0,
+        "gt_dist_ft": 9.742288763561248,
+        "abs_error": 0.2577112364387517,
+        "rel_error": 0.02645284313504033,
+        "label": "refrigerator"
+      }
+    ],
+    "mean_object_abs_error_ft": 0.3339029653723036,
+    "mean_object_rel_error": 0.06509247478339378
+  },
+  {
+    "idx": 264,
+    "category": "bright",
+    "frame_shape": [
+      640,
+      480
+    ],
+    "num_detections": 4,
+    "metrics": {
+      "rmse_normalized": 35.799232482910156,
+      "mae_normalized": 28.267385482788086,
+      "delta_1_25": 44.72265625,
+      "delta_2_1_5625": 61.230143229166664,
+      "delta_3_1_953": 74.001953125
+    },
+    "object_errors": [
+      {
+        "det_dist_ft": 3.007518796992481,
+        "gt_dist_ft": 10.798214803647994,
+        "abs_error": 7.790696006655513,
+        "rel_error": 0.721479999084993,
+        "label": "sink"
+      },
+      {
+        "det_dist_ft": 4.390243902439025,
+        "gt_dist_ft": 5.726921225380898,
+        "abs_error": 1.3366773229418731,
+        "rel_error": 0.23340242869378225,
+        "label": "person"
+      },
+      {
+        "det_dist_ft": 6.486486486486487,
+        "gt_dist_ft": 14.331377230205536,
+        "abs_error": 7.844890743719049,
+        "rel_error": 0.5473926628059695,
+        "label": "sink"
+      },
+      {
+        "det_dist_ft": 9.868421052631579,
+        "gt_dist_ft": 11.760092220516205,
+        "abs_error": 1.8916711678846259,
+        "rel_error": 0.16085513042019256,
+        "label": "refrigerator"
+      }
+    ],
+    "mean_object_abs_error_ft": 4.715983810300266,
+    "mean_object_rel_error": 0.41578255525123436
+  },
+  {
+    "idx": 1254,
+    "category": "bright",
+    "frame_shape": [
+      640,
+      480
+    ],
+    "num_detections": 0,
+    "metrics": {
+      "rmse_normalized": 76.09778594970703,
+      "mae_normalized": 60.33873748779297,
+      "delta_1_25": 12.682291666666668,
+      "delta_2_1_5625": 29.366536458333332,
+      "delta_3_1_953": 40.705078125
+    },
+    "object_errors": [],
+    "mean_object_abs_error_ft": null,
+    "mean_object_rel_error": null
+  },
+  {
+    "idx": 453,
+    "category": "bright",
+    "frame_shape": [
+      640,
+      480
+    ],
+    "num_detections": 0,
+    "metrics": {
+      "rmse_normalized": 94.41150665283203,
+      "mae_normalized": 76.20310974121094,
+      "delta_1_25": 15.9541015625,
+      "delta_2_1_5625": 26.633463541666668,
+      "delta_3_1_953": 35.4755859375
+    },
+    "object_errors": [],
+    "mean_object_abs_error_ft": null,
+    "mean_object_rel_error": null
+  },
+  {
+    "idx": 1011,
+    "category": "bright",
+    "frame_shape": [
+      640,
+      480
+    ],
+    "num_detections": 9,
+    "metrics": {
+      "rmse_normalized": 57.53097152709961,
+      "mae_normalized": 41.854835510253906,
+      "delta_1_25": 15.330078124999998,
+      "delta_2_1_5625": 33.96907552083333,
+      "delta_3_1_953": 54.8720703125
+    },
+    "object_errors": [
+      {
+        "det_dist_ft": 1.6304347826086956,
+        "gt_dist_ft": 5.748383200359345,
+        "abs_error": 4.117948417750649,
+        "rel_error": 0.7163663719379785,
+        "label": "bird"
+      },
+      {
+        "det_dist_ft": 1.6574585635359116,
+        "gt_dist_ft": 8.294148504037857,
+        "abs_error": 6.636689940501945,
+        "rel_error": 0.8001653138077999,
+        "label": "bird"
+      },
+      {
+        "det_dist_ft": 4.090909090909091,
+        "gt_dist_ft": 6.840118179035187,
+        "abs_error": 2.749209088126096,
+        "rel_error": 0.4019242089343371,
+        "label": "book"
+      },
+      {
+        "det_dist_ft": 4.137931034482759,
+        "gt_dist_ft": 6.878690676898956,
+        "abs_error": 2.7407596424161973,
+        "rel_error": 0.39844205404098554,
+        "label": "book"
+      },
+      {
+        "det_dist_ft": 4.285714285714286,
+        "gt_dist_ft": 6.8401134857559205,
+        "abs_error": 2.554399200041635,
+        "rel_error": 0.3734439794545808,
+        "label": "book"
+      },
+      {
+        "det_dist_ft": 4.337349397590361,
+        "gt_dist_ft": 6.793601523799897,
+        "abs_error": 2.4562521262095354,
+        "rel_error": 0.3615537528370767,
+        "label": "book"
+      },
+      {
+        "det_dist_ft": 4.390243902439025,
+        "gt_dist_ft": 6.921429242324829,
+        "abs_error": 2.5311853398858046,
+        "rel_error": 0.36570269683716483,
+        "label": "book"
+      },
+      {
+        "det_dist_ft": 5.070422535211268,
+        "gt_dist_ft": 7.704161842956543,
+        "abs_error": 2.633739307745275,
+        "rel_error": 0.34185929130670406,
+        "label": "backpack"
+      },
+      {
+        "det_dist_ft": 6.990291262135922,
+        "gt_dist_ft": 7.868145020523071,
+        "abs_error": 0.8778537583871495,
+        "rel_error": 0.11157061239941281,
+        "label": "backpack"
+      }
+    ],
+    "mean_object_abs_error_ft": 3.033115202340477,
+    "mean_object_rel_error": 0.4301142535062267
+  },
+  {
+    "idx": 633,
+    "category": "bright",
+    "frame_shape": [
+      640,
+      480
+    ],
+    "num_detections": 3,
+    "metrics": {
+      "rmse_normalized": 53.54960250854492,
+      "mae_normalized": 41.199954986572266,
+      "delta_1_25": 30.774088541666668,
+      "delta_2_1_5625": 56.154296875,
+      "delta_3_1_953": 69.8837890625
+    },
+    "object_errors": [
+      {
+        "det_dist_ft": 2.912621359223301,
+        "gt_dist_ft": 8.95186778927803,
+        "abs_error": 6.039246430054728,
+        "rel_error": 0.674635346747206,
+        "label": "person"
+      },
+      {
+        "det_dist_ft": 14.150943396226415,
+        "gt_dist_ft": 11.117048819541932,
+        "abs_error": 3.0338945766844834,
+        "rel_error": 0.2729046733474264,
+        "label": "refrigerator"
+      },
+      {
+        "det_dist_ft": 30.508474576271187,
+        "gt_dist_ft": 10.490657173404694,
+        "abs_error": 20.01781740286649,
+        "rel_error": 1.9081566647335022,
+        "label": "tv"
+      }
+    ],
+    "mean_object_abs_error_ft": 9.696986136535235,
+    "mean_object_rel_error": 0.9518988949427115
+  },
+  {
+    "idx": 433,
+    "category": "bright",
+    "frame_shape": [
+      640,
+      480
+    ],
+    "num_detections": 1,
+    "metrics": {
+      "rmse_normalized": 57.0648078918457,
+      "mae_normalized": 42.54375457763672,
+      "delta_1_25": 31.246093749999996,
+      "delta_2_1_5625": 57.65657552083333,
+      "delta_3_1_953": 74.54036458333333
+    },
+    "object_errors": [
+      {
+        "det_dist_ft": 14.634146341463415,
+        "gt_dist_ft": 8.885288147392274,
+        "abs_error": 5.748858194071142,
+        "rel_error": 0.6470086393043273,
+        "label": "tv"
+      }
+    ],
+    "mean_object_abs_error_ft": 5.748858194071142,
+    "mean_object_rel_error": 0.6470086393043273
+  },
+  {
+    "idx": 1081,
+    "category": "bright",
+    "frame_shape": [
+      640,
+      480
+    ],
+    "num_detections": 3,
+    "metrics": {
+      "rmse_normalized": 39.45647430419922,
+      "mae_normalized": 32.94525146484375,
+      "delta_1_25": 36.44140625,
+      "delta_2_1_5625": 68.548828125,
+      "delta_3_1_953": 77.20930989583333
+    },
+    "object_errors": [
+      {
+        "det_dist_ft": 4.615384615384615,
+        "gt_dist_ft": 14.31957519727707,
+        "abs_error": 9.704190581892455,
+        "rel_error": 0.6776870436587916,
+        "label": "cup"
+      },
+      {
+        "det_dist_ft": 8.333333333333334,
+        "gt_dist_ft": 11.008915665245055,
+        "abs_error": 2.6755823319117216,
+        "rel_error": 0.2430377716815913,
+        "label": "suitcase"
+      },
+      {
+        "det_dist_ft": 15.0,
+        "gt_dist_ft": 8.088539068231583,
+        "abs_error": 6.911460931768417,
+        "rel_error": 0.8544758050206818,
+        "label": "couch"
+      }
+    ],
+    "mean_object_abs_error_ft": 6.4304112818575305,
+    "mean_object_rel_error": 0.5917335401203548
+  },
+  {
+    "idx": 0,
+    "category": "bright",
+    "frame_shape": [
+      640,
+      480
+    ],
+    "num_detections": 3,
+    "metrics": {
+      "rmse_normalized": 74.00292205810547,
+      "mae_normalized": 59.50491714477539,
+      "delta_1_25": 27.596028645833332,
+      "delta_2_1_5625": 46.465169270833336,
+      "delta_3_1_953": 65.94368489583333
+    },
+    "object_errors": [
+      {
+        "det_dist_ft": 3.3112582781456954,
+        "gt_dist_ft": 9.893307539367676,
+        "abs_error": 6.5820492612219805,
+        "rel_error": 0.6653032097739345,
+        "label": "refrigerator"
+      },
+      {
+        "det_dist_ft": 6.936416184971098,
+        "gt_dist_ft": 8.64262840063095,
+        "abs_error": 1.7062122156598525,
+        "rel_error": 0.1974182085088017,
+        "label": "oven"
+      },
+      {
+        "det_dist_ft": 8.219178082191782,
+        "gt_dist_ft": 9.15760629026413,
+        "abs_error": 0.9384282080723487,
+        "rel_error": 0.10247527337684681,
+        "label": "microwave"
+      }
+    ],
+    "mean_object_abs_error_ft": 3.0755632283180603,
+    "mean_object_rel_error": 0.3217322305531944
+  },
+  {
+    "idx": 986,
+    "category": "bright",
+    "frame_shape": [
+      640,
+      480
+    ],
+    "num_detections": 1,
+    "metrics": {
+      "rmse_normalized": 50.12840270996094,
+      "mae_normalized": 41.950843811035156,
+      "delta_1_25": 20.389973958333332,
+      "delta_2_1_5625": 43.7900390625,
+      "delta_3_1_953": 57.121744791666664
+    },
+    "object_errors": [
+      {
+        "det_dist_ft": 1.2765957446808511,
+        "gt_dist_ft": 8.894318016700744,
+        "abs_error": 7.617722272019893,
+        "rel_error": 0.8564706431360107,
+        "label": "vase"
+      }
+    ],
+    "mean_object_abs_error_ft": 7.617722272019893,
+    "mean_object_rel_error": 0.8564706431360107
+  },
+  {
+    "idx": 25,
+    "category": "bright",
+    "frame_shape": [
+      640,
+      480
+    ],
+    "num_detections": 1,
+    "metrics": {
+      "rmse_normalized": 108.68981170654297,
+      "mae_normalized": 94.7763442993164,
+      "delta_1_25": 8.7734375,
+      "delta_2_1_5625": 16.5751953125,
+      "delta_3_1_953": 28.690429687500004
+    },
+    "object_errors": [
+      {
+        "det_dist_ft": 6.474820143884892,
+        "gt_dist_ft": 8.946263231620788,
+        "abs_error": 2.4714430877358966,
+        "rel_error": 0.2762542330523564,
+        "label": "chair"
+      }
+    ],
+    "mean_object_abs_error_ft": 2.4714430877358966,
+    "mean_object_rel_error": 0.2762542330523564
+  },
+  {
+    "idx": 241,
+    "category": "bright",
+    "frame_shape": [
+      640,
+      480
+    ],
+    "num_detections": 0,
+    "metrics": {
+      "rmse_normalized": 91.70057678222656,
+      "mae_normalized": 78.48590850830078,
+      "delta_1_25": 11.200846354166668,
+      "delta_2_1_5625": 26.836263020833336,
+      "delta_3_1_953": 38.4404296875
+    },
+    "object_errors": [],
+    "mean_object_abs_error_ft": null,
+    "mean_object_rel_error": null
+  },
+  {
+    "idx": 723,
+    "category": "bright",
+    "frame_shape": [
+      640,
+      480
+    ],
+    "num_detections": 2,
+    "metrics": {
+      "rmse_normalized": 78.42080688476562,
+      "mae_normalized": 59.497772216796875,
+      "delta_1_25": 9.949544270833334,
+      "delta_2_1_5625": 19.705403645833332,
+      "delta_3_1_953": 34.41927083333333
+    },
+    "object_errors": [
+      {
+        "det_dist_ft": 5.921052631578948,
+        "gt_dist_ft": 7.049333617744446,
+        "abs_error": 1.1282809861654979,
+        "rel_error": 0.16005498495991322,
+        "label": "toilet"
+      },
+      {
+        "det_dist_ft": 17.307692307692307,
+        "gt_dist_ft": 14.583123165626526,
+        "abs_error": 2.7245691420657803,
+        "rel_error": 0.18683029081779864,
+        "label": "person"
+      }
+    ],
+    "mean_object_abs_error_ft": 1.926425064115639,
+    "mean_object_rel_error": 0.17344263788885594
+  },
+  {
+    "idx": 487,
+    "category": "bright",
+    "frame_shape": [
+      640,
+      480
+    ],
+    "num_detections": 1,
+    "metrics": {
+      "rmse_normalized": 55.16094970703125,
+      "mae_normalized": 48.88838195800781,
+      "delta_1_25": 10.835286458333334,
+      "delta_2_1_5625": 30.482096354166664,
+      "delta_3_1_953": 51.368815104166664
+    },
+    "object_errors": [
+      {
+        "det_dist_ft": 3.75,
+        "gt_dist_ft": 7.584938469753265,
+        "abs_error": 3.834938469753265,
+        "rel_error": 0.5055991535127132,
+        "label": "person"
+      }
+    ],
+    "mean_object_abs_error_ft": 3.834938469753265,
+    "mean_object_rel_error": 0.5055991535127132
+  },
+  {
+    "idx": 689,
+    "category": "bright",
+    "frame_shape": [
+      640,
+      480
+    ],
+    "num_detections": 0,
+    "metrics": {
+      "rmse_normalized": 105.96308135986328,
+      "mae_normalized": 84.36103057861328,
+      "delta_1_25": 14.925130208333334,
+      "delta_2_1_5625": 26.329427083333336,
+      "delta_3_1_953": 35.48860677083333
+    },
+    "object_errors": [],
+    "mean_object_abs_error_ft": null,
+    "mean_object_rel_error": null
+  },
+  {
+    "idx": 455,
+    "category": "bright",
+    "frame_shape": [
+      640,
+      480
+    ],
+    "num_detections": 3,
+    "metrics": {
+      "rmse_normalized": 57.54228973388672,
+      "mae_normalized": 38.15624237060547,
+      "delta_1_25": 23.082682291666668,
+      "delta_2_1_5625": 39.44401041666667,
+      "delta_3_1_953": 52.53222656249999
+    },
+    "object_errors": [
+      {
+        "det_dist_ft": 3.4615384615384617,
+        "gt_dist_ft": 4.405804178094864,
+        "abs_error": 0.9442657165564023,
+        "rel_error": 0.21432312431205625,
+        "label": "person"
+      },
+      {
+        "det_dist_ft": 7.578947368421052,
+        "gt_dist_ft": 6.896888085041046,
+        "abs_error": 0.6820592833800063,
+        "rel_error": 0.09889377281028436,
+        "label": "laptop"
+      },
+      {
+        "det_dist_ft": 32.142857142857146,
+        "gt_dist_ft": 6.559453038988114,
+        "abs_error": 25.583404103869032,
+        "rel_error": 3.9002343567072213,
+        "label": "tv"
+      }
+    ],
+    "mean_object_abs_error_ft": 9.06990970126848,
+    "mean_object_rel_error": 1.4044837512765207
+  },
+  {
+    "idx": 1272,
+    "category": "bright",
+    "frame_shape": [
+      640,
+      480
+    ],
+    "num_detections": 2,
+    "metrics": {
+      "rmse_normalized": 62.161312103271484,
+      "mae_normalized": 40.485599517822266,
+      "delta_1_25": 18.881510416666668,
+      "delta_2_1_5625": 38.8818359375,
+      "delta_3_1_953": 54.9033203125
+    },
+    "object_errors": [
+      {
+        "det_dist_ft": 5.769230769230769,
+        "gt_dist_ft": 18.428013983268738,
+        "abs_error": 12.658783214037967,
+        "rel_error": 0.6869314960109754,
+        "label": "tv"
+      },
+      {
+        "det_dist_ft": 9.0,
+        "gt_dist_ft": 11.859937043628692,
+        "abs_error": 2.859937043628692,
+        "rel_error": 0.24114268339772396,
+        "label": "bottle"
+      }
+    ],
+    "mean_object_abs_error_ft": 7.75936012883333,
+    "mean_object_rel_error": 0.46403708970434965
+  },
+  {
+    "idx": 524,
+    "category": "bright",
+    "frame_shape": [
+      640,
+      480
+    ],
+    "num_detections": 1,
+    "metrics": {
+      "rmse_normalized": 65.5624771118164,
+      "mae_normalized": 51.57726287841797,
+      "delta_1_25": 52.848307291666664,
+      "delta_2_1_5625": 68.97200520833333,
+      "delta_3_1_953": 71.6494140625
+    },
+    "object_errors": [
+      {
+        "det_dist_ft": 15.789473684210526,
+        "gt_dist_ft": 6.246989367485046,
+        "abs_error": 9.54248431672548,
+        "rel_error": 1.5275333053059374,
+        "label": "refrigerator"
+      }
+    ],
+    "mean_object_abs_error_ft": 9.54248431672548,
+    "mean_object_rel_error": 1.5275333053059374
+  },
+  {
+    "idx": 132,
+    "category": "bright",
+    "frame_shape": [
+      640,
+      480
+    ],
+    "num_detections": 5,
+    "metrics": {
+      "rmse_normalized": 91.5283203125,
+      "mae_normalized": 76.01622772216797,
+      "delta_1_25": 27.772135416666664,
+      "delta_2_1_5625": 51.84375,
+      "delta_3_1_953": 61.57421875
+    },
+    "object_errors": [
+      {
+        "det_dist_ft": 9.473684210526315,
+        "gt_dist_ft": 4.562717712659836,
+        "abs_error": 4.910966497866479,
+        "rel_error": 1.0763248588095604,
+        "label": "book"
+      },
+      {
+        "det_dist_ft": 9.72972972972973,
+        "gt_dist_ft": 4.54081730717659,
+        "abs_error": 5.18891242255314,
+        "rel_error": 1.1427265339110342,
+        "label": "book"
+      },
+      {
+        "det_dist_ft": 17.142857142857142,
+        "gt_dist_ft": 4.439500358800888,
+        "abs_error": 12.703356784056254,
+        "rel_error": 2.8614383956232943,
+        "label": "book"
+      },
+      {
+        "det_dist_ft": 17.142857142857142,
+        "gt_dist_ft": 4.430863942737579,
+        "abs_error": 12.711993200119563,
+        "rel_error": 2.86896491618868,
+        "label": "book"
+      },
+      {
+        "det_dist_ft": 17.142857142857142,
+        "gt_dist_ft": 4.501979639034271,
+        "abs_error": 12.640877503822871,
+        "rel_error": 2.8078486615578058,
+        "label": "book"
+      }
+    ],
+    "mean_object_abs_error_ft": 9.631221281683661,
+    "mean_object_rel_error": 2.1514606732180748
+  },
+  {
+    "idx": 1119,
+    "category": "planar",
+    "frame_shape": [
+      640,
+      480
+    ],
+    "num_detections": 0,
+    "metrics": {
+      "rmse_normalized": 63.801109313964844,
+      "mae_normalized": 50.95655822753906,
+      "delta_1_25": 36.763346354166664,
+      "delta_2_1_5625": 58.030598958333336,
+      "delta_3_1_953": 69.6396484375
+    },
+    "object_errors": [],
+    "mean_object_abs_error_ft": null,
+    "mean_object_rel_error": null
+  },
+  {
+    "idx": 583,
+    "category": "planar",
+    "frame_shape": [
+      640,
+      480
+    ],
+    "num_detections": 2,
+    "metrics": {
+      "rmse_normalized": 53.53901672363281,
+      "mae_normalized": 40.97602844238281,
+      "delta_1_25": 46.23567708333333,
+      "delta_2_1_5625": 72.31966145833333,
+      "delta_3_1_953": 83.01432291666667
+    },
+    "object_errors": [
+      {
+        "det_dist_ft": 5.660377358490566,
+        "gt_dist_ft": 5.835921071915626,
+        "abs_error": 0.1755437134250606,
+        "rel_error": 0.03007986421712157,
+        "label": "sink"
+      },
+      {
+        "det_dist_ft": 7.547169811320755,
+        "gt_dist_ft": 4.585701092333793,
+        "abs_error": 2.9614687189869615,
+        "rel_error": 0.645805005463142,
+        "label": "sink"
+      }
+    ],
+    "mean_object_abs_error_ft": 1.568506216206011,
+    "mean_object_rel_error": 0.3379424348401318
+  },
+  {
+    "idx": 1257,
+    "category": "planar",
+    "frame_shape": [
+      640,
+      480
+    ],
+    "num_detections": 2,
+    "metrics": {
+      "rmse_normalized": 123.93457794189453,
+      "mae_normalized": 99.2182846069336,
+      "delta_1_25": 2.2981770833333335,
+      "delta_2_1_5625": 4.890950520833334,
+      "delta_3_1_953": 12.339192708333334
+    },
+    "object_errors": [
+      {
+        "det_dist_ft": 3.8626609442060085,
+        "gt_dist_ft": 6.837160630884171,
+        "abs_error": 2.974499686678162,
+        "rel_error": 0.43504896948625654,
+        "label": "person"
+      },
+      {
+        "det_dist_ft": 10.126582278481013,
+        "gt_dist_ft": 10.013669815006256,
+        "abs_error": 0.11291246347475692,
+        "rel_error": 0.011275832493053535,
+        "label": "dining table"
+      }
+    ],
+    "mean_object_abs_error_ft": 1.5437060750764595,
+    "mean_object_rel_error": 0.22316240098965504
+  },
+  {
+    "idx": 1176,
+    "category": "planar",
+    "frame_shape": [
+      640,
+      480
+    ],
+    "num_detections": 2,
+    "metrics": {
+      "rmse_normalized": 118.87439727783203,
+      "mae_normalized": 99.68730926513672,
+      "delta_1_25": 4.998046875,
+      "delta_2_1_5625": 9.648763020833332,
+      "delta_3_1_953": 15.3798828125
+    },
+    "object_errors": [
+      {
+        "det_dist_ft": 5.294117647058823,
+        "gt_dist_ft": 8.235883788585662,
+        "abs_error": 2.9417661415268386,
+        "rel_error": 0.3571888842826939,
+        "label": "person"
+      },
+      {
+        "det_dist_ft": 6.206896551724138,
+        "gt_dist_ft": 12.17014090116501,
+        "abs_error": 5.963244349440871,
+        "rel_error": 0.48998975425749003,
+        "label": "bottle"
+      }
+    ],
+    "mean_object_abs_error_ft": 4.452505245483855,
+    "mean_object_rel_error": 0.42358931927009197
+  },
+  {
+    "idx": 152,
+    "category": "planar",
+    "frame_shape": [
+      640,
+      480
+    ],
+    "num_detections": 1,
+    "metrics": {
+      "rmse_normalized": 67.94074249267578,
+      "mae_normalized": 53.44119644165039,
+      "delta_1_25": 38.8974609375,
+      "delta_2_1_5625": 61.297526041666664,
+      "delta_3_1_953": 76.7548828125
+    },
+    "object_errors": [
+      {
+        "det_dist_ft": 3.6437246963562755,
+        "gt_dist_ft": 6.989128231315613,
+        "abs_error": 3.3454035349593374,
+        "rel_error": 0.47865819945467053,
+        "label": "person"
+      }
+    ],
+    "mean_object_abs_error_ft": 3.3454035349593374,
+    "mean_object_rel_error": 0.47865819945467053
+  },
+  {
+    "idx": 1170,
+    "category": "planar",
+    "frame_shape": [
+      640,
+      480
+    ],
+    "num_detections": 0,
+    "metrics": {
+      "rmse_normalized": 87.89632415771484,
+      "mae_normalized": 68.18181610107422,
+      "delta_1_25": 34.644205729166664,
+      "delta_2_1_5625": 48.28515625,
+      "delta_3_1_953": 55.89127604166667
+    },
+    "object_errors": [],
+    "mean_object_abs_error_ft": null,
+    "mean_object_rel_error": null
+  },
+  {
+    "idx": 1155,
+    "category": "planar",
+    "frame_shape": [
+      640,
+      480
+    ],
+    "num_detections": 3,
+    "metrics": {
+      "rmse_normalized": 60.28109359741211,
+      "mae_normalized": 49.39720916748047,
+      "delta_1_25": 22.90625,
+      "delta_2_1_5625": 40.9765625,
+      "delta_3_1_953": 61.755533854166664
+    },
+    "object_errors": [
+      {
+        "det_dist_ft": 5.027932960893855,
+        "gt_dist_ft": 3.701134891500473,
+        "abs_error": 1.3267980693933819,
+        "rel_error": 0.3584841158965395,
+        "label": "keyboard"
+      },
+      {
+        "det_dist_ft": 6.164383561643835,
+        "gt_dist_ft": 7.075931995773315,
+        "abs_error": 0.9115484341294797,
+        "rel_error": 0.12882379800625238,
+        "label": "tv"
+      },
+      {
+        "det_dist_ft": 16.363636363636363,
+        "gt_dist_ft": 6.795041578321457,
+        "abs_error": 9.568594785314907,
+        "rel_error": 1.4081731031406854,
+        "label": "person"
+      }
+    ],
+    "mean_object_abs_error_ft": 3.9356470962792565,
+    "mean_object_rel_error": 0.6318270056811591
+  },
+  {
+    "idx": 491,
+    "category": "planar",
+    "frame_shape": [
+      640,
+      480
+    ],
+    "num_detections": 3,
+    "metrics": {
+      "rmse_normalized": 56.7696647644043,
+      "mae_normalized": 44.16571044921875,
+      "delta_1_25": 16.624674479166668,
+      "delta_2_1_5625": 27.059570312499996,
+      "delta_3_1_953": 42.871419270833336
+    },
+    "object_errors": [
+      {
+        "det_dist_ft": 2.4193548387096775,
+        "gt_dist_ft": 5.400538460893631,
+        "abs_error": 2.9811836221839534,
+        "rel_error": 0.5520159968809212,
+        "label": "chair"
+      },
+      {
+        "det_dist_ft": 2.771362586605081,
+        "gt_dist_ft": 5.849018058815003,
+        "abs_error": 3.077655472209922,
+        "rel_error": 0.5261832740577053,
+        "label": "oven"
+      },
+      {
+        "det_dist_ft": 4.225352112676056,
+        "gt_dist_ft": 13.596361199874877,
+        "abs_error": 9.371009087198821,
+        "rel_error": 0.6892291951823889,
+        "label": "bowl"
+      }
+    ],
+    "mean_object_abs_error_ft": 5.143282727197565,
+    "mean_object_rel_error": 0.5891428220403384
+  },
+  {
+    "idx": 137,
+    "category": "planar",
+    "frame_shape": [
+      640,
+      480
+    ],
+    "num_detections": 10,
+    "metrics": {
+      "rmse_normalized": 129.6670379638672,
+      "mae_normalized": 109.15487670898438,
+      "delta_1_25": 1.5257161458333333,
+      "delta_2_1_5625": 3.2526041666666665,
+      "delta_3_1_953": 5.0166015625
+    },
+    "object_errors": [
+      {
+        "det_dist_ft": 3.0,
+        "gt_dist_ft": 4.23652385266304,
+        "abs_error": 1.2365238526630398,
+        "rel_error": 0.29187227445580705,
+        "label": "knife"
+      },
+      {
+        "det_dist_ft": 4.285714285714286,
+        "gt_dist_ft": 4.372072015581131,
+        "abs_error": 0.08635772986684565,
+        "rel_error": 0.019752128866835937,
+        "label": "knife"
+      },
+      {
+        "det_dist_ft": 4.285714285714286,
+        "gt_dist_ft": 4.345661759829521,
+        "abs_error": 0.059947474115235266,
+        "rel_error": 0.013794786025313435,
+        "label": "knife"
+      },
+      {
+        "det_dist_ft": 5.0,
+        "gt_dist_ft": 4.415499710845947,
+        "abs_error": 0.5845002891540529,
+        "rel_error": 0.1323746636690575,
+        "label": "knife"
+      },
+      {
+        "det_dist_ft": 5.0,
+        "gt_dist_ft": 4.619039410495758,
+        "abs_error": 0.38096058950424183,
+        "rel_error": 0.08247615048241244,
+        "label": "knife"
+      },
+      {
+        "det_dist_ft": 6.0,
+        "gt_dist_ft": 4.371409480991363,
+        "abs_error": 1.628590519008637,
+        "rel_error": 0.37255501368389304,
+        "label": "knife"
+      },
+      {
+        "det_dist_ft": 6.206896551724138,
+        "gt_dist_ft": 3.3381339888572694,
+        "abs_error": 2.8687625628668685,
+        "rel_error": 0.8593910767041801,
+        "label": "chair"
+      },
+      {
+        "det_dist_ft": 6.666666666666667,
+        "gt_dist_ft": 4.398327784223556,
+        "abs_error": 2.2683388824431105,
+        "rel_error": 0.515727565958012,
+        "label": "knife"
+      },
+      {
+        "det_dist_ft": 6.666666666666667,
+        "gt_dist_ft": 4.380693960700035,
+        "abs_error": 2.285972705966632,
+        "rel_error": 0.5218288989083669,
+        "label": "knife"
+      },
+      {
+        "det_dist_ft": 6.666666666666667,
+        "gt_dist_ft": 4.712918293447495,
+        "abs_error": 1.953748373219172,
+        "rel_error": 0.4145517175495116,
+        "label": "knife"
+      }
+    ],
+    "mean_object_abs_error_ft": 1.3353702978807835,
+    "mean_object_rel_error": 0.322432427630339
+  },
+  {
+    "idx": 1221,
+    "category": "planar",
+    "frame_shape": [
+      640,
+      480
+    ],
+    "num_detections": 2,
+    "metrics": {
+      "rmse_normalized": 72.47525787353516,
+      "mae_normalized": 64.28008270263672,
+      "delta_1_25": 2.0911458333333335,
+      "delta_2_1_5625": 4.337565104166666,
+      "delta_3_1_953": 7.029622395833333
+    },
+    "object_errors": [
+      {
+        "det_dist_ft": 0.7377049180327869,
+        "gt_dist_ft": 10.257588142824172,
+        "abs_error": 9.519883224791386,
+        "rel_error": 0.9280820298338008,
+        "label": "tie"
+      },
+      {
+        "det_dist_ft": 3.4220532319391634,
+        "gt_dist_ft": 10.615429567127228,
+        "abs_error": 7.193376335188065,
+        "rel_error": 0.6776340316423721,
+        "label": "person"
+      }
+    ],
+    "mean_object_abs_error_ft": 8.356629779989724,
+    "mean_object_rel_error": 0.8028580307380865
+  },
+  {
+    "idx": 795,
+    "category": "planar",
+    "frame_shape": [
+      640,
+      480
+    ],
+    "num_detections": 0,
+    "metrics": {
+      "rmse_normalized": 32.19750213623047,
+      "mae_normalized": 25.938793182373047,
+      "delta_1_25": 20.522135416666668,
+      "delta_2_1_5625": 46.290690104166664,
+      "delta_3_1_953": 76.83235677083333
+    },
+    "object_errors": [],
+    "mean_object_abs_error_ft": null,
+    "mean_object_rel_error": null
+  },
+  {
+    "idx": 1308,
+    "category": "planar",
+    "frame_shape": [
+      640,
+      480
+    ],
+    "num_detections": 1,
+    "metrics": {
+      "rmse_normalized": 99.87503051757812,
+      "mae_normalized": 83.09237670898438,
+      "delta_1_25": 4.656901041666667,
+      "delta_2_1_5625": 15.613932291666666,
+      "delta_3_1_953": 29.2421875
+    },
+    "object_errors": [
+      {
+        "det_dist_ft": 4.30622009569378,
+        "gt_dist_ft": 4.533961208381653,
+        "abs_error": 0.22774111268787323,
+        "rel_error": 0.05023005319649898,
+        "label": "chair"
+      }
+    ],
+    "mean_object_abs_error_ft": 0.22774111268787323,
+    "mean_object_rel_error": 0.05023005319649898
+  },
+  {
+    "idx": 1436,
+    "category": "planar",
+    "frame_shape": [
+      640,
+      480
+    ],
+    "num_detections": 1,
+    "metrics": {
+      "rmse_normalized": 59.828704833984375,
+      "mae_normalized": 51.872283935546875,
+      "delta_1_25": 24.827473958333332,
+      "delta_2_1_5625": 59.37109375,
+      "delta_3_1_953": 81.47493489583333
+    },
+    "object_errors": [
+      {
+        "det_dist_ft": 10.714285714285714,
+        "gt_dist_ft": 19.230164244651796,
+        "abs_error": 8.515878530366082,
+        "rel_error": 0.442839614993641,
+        "label": "tv"
+      }
+    ],
+    "mean_object_abs_error_ft": 8.515878530366082,
+    "mean_object_rel_error": 0.442839614993641
+  },
+  {
+    "idx": 357,
+    "category": "planar",
+    "frame_shape": [
+      640,
+      480
+    ],
+    "num_detections": 2,
+    "metrics": {
+      "rmse_normalized": 69.71340942382812,
+      "mae_normalized": 62.03852844238281,
+      "delta_1_25": 20.544921875,
+      "delta_2_1_5625": 36.484700520833336,
+      "delta_3_1_953": 81.39908854166666
+    },
+    "object_errors": [
+      {
+        "det_dist_ft": 8.0,
+        "gt_dist_ft": 14.673243514099122,
+        "abs_error": 6.673243514099122,
+        "rel_error": 0.45478993841320653,
+        "label": "book"
+      },
+      {
+        "det_dist_ft": 9.72972972972973,
+        "gt_dist_ft": 15.04219001935959,
+        "abs_error": 5.312460289629859,
+        "rel_error": 0.3531706674887513,
+        "label": "book"
+      }
+    ],
+    "mean_object_abs_error_ft": 5.992851901864491,
+    "mean_object_rel_error": 0.4039803029509789
+  },
+  {
+    "idx": 584,
+    "category": "planar",
+    "frame_shape": [
+      640,
+      480
+    ],
+    "num_detections": 1,
+    "metrics": {
+      "rmse_normalized": 100.96868133544922,
+      "mae_normalized": 90.98235321044922,
+      "delta_1_25": 11.735026041666668,
+      "delta_2_1_5625": 16.666341145833332,
+      "delta_3_1_953": 22.427734375
+    },
+    "object_errors": [
+      {
+        "det_dist_ft": 3.3482142857142856,
+        "gt_dist_ft": 7.03244563451767,
+        "abs_error": 3.684231348803384,
+        "rel_error": 0.5238904842321006,
+        "label": "refrigerator"
+      }
+    ],
+    "mean_object_abs_error_ft": 3.684231348803384,
+    "mean_object_rel_error": 0.5238904842321006
+  },
+  {
+    "idx": 918,
+    "category": "planar",
+    "frame_shape": [
+      640,
+      480
+    ],
+    "num_detections": 3,
+    "metrics": {
+      "rmse_normalized": 113.3231201171875,
+      "mae_normalized": 91.9950180053711,
+      "delta_1_25": 12.990559895833334,
+      "delta_2_1_5625": 22.001302083333332,
+      "delta_3_1_953": 26.06640625
+    },
+    "object_errors": [
+      {
+        "det_dist_ft": 5.0,
+        "gt_dist_ft": 9.412313684902191,
+        "abs_error": 4.412313684902191,
+        "rel_error": 0.4687809854849777,
+        "label": "book"
+      },
+      {
+        "det_dist_ft": 5.202312138728324,
+        "gt_dist_ft": 8.850071344203949,
+        "abs_error": 3.6477592054756247,
+        "rel_error": 0.41217285868148396,
+        "label": "suitcase"
+      },
+      {
+        "det_dist_ft": 6.7669172932330826,
+        "gt_dist_ft": 9.979089733371735,
+        "abs_error": 3.2121724401386524,
+        "rel_error": 0.3218903252665034,
+        "label": "suitcase"
+      }
+    ],
+    "mean_object_abs_error_ft": 3.7574151101721562,
+    "mean_object_rel_error": 0.4009480564776551
+  },
+  {
+    "idx": 468,
+    "category": "planar",
+    "frame_shape": [
+      640,
+      480
+    ],
+    "num_detections": 0,
+    "metrics": {
+      "rmse_normalized": 35.1038818359375,
+      "mae_normalized": 30.223941802978516,
+      "delta_1_25": 7.196940104166667,
+      "delta_2_1_5625": 22.360026041666668,
+      "delta_3_1_953": 38.82877604166667
+    },
+    "object_errors": [],
+    "mean_object_abs_error_ft": null,
+    "mean_object_rel_error": null
+  },
+  {
+    "idx": 391,
+    "category": "planar",
+    "frame_shape": [
+      640,
+      480
+    ],
+    "num_detections": 3,
+    "metrics": {
+      "rmse_normalized": 118.18254089355469,
+      "mae_normalized": 101.42285919189453,
+      "delta_1_25": 4.170572916666666,
+      "delta_2_1_5625": 9.441731770833334,
+      "delta_3_1_953": 13.970703125
+    },
+    "object_errors": [
+      {
+        "det_dist_ft": 3.585657370517928,
+        "gt_dist_ft": 5.4239919507074354,
+        "abs_error": 1.8383345801895072,
+        "rel_error": 0.3389264948945469,
+        "label": "suitcase"
+      },
+      {
+        "det_dist_ft": 4.090909090909091,
+        "gt_dist_ft": 4.13988141043663,
+        "abs_error": 0.048972319527539554,
+        "rel_error": 0.011829401538913762,
+        "label": "book"
+      },
+      {
+        "det_dist_ft": 8.0,
+        "gt_dist_ft": 11.770764737567902,
+        "abs_error": 3.7707647375679016,
+        "rel_error": 0.3203500215693738,
+        "label": "book"
+      }
+    ],
+    "mean_object_abs_error_ft": 1.8860238790949826,
+    "mean_object_rel_error": 0.2237019726676115
+  },
+  {
+    "idx": 992,
+    "category": "planar",
+    "frame_shape": [
+      640,
+      480
+    ],
+    "num_detections": 1,
+    "metrics": {
+      "rmse_normalized": 61.948822021484375,
+      "mae_normalized": 51.79486846923828,
+      "delta_1_25": 15.83203125,
+      "delta_2_1_5625": 33.63671875,
+      "delta_3_1_953": 62.39192708333333
+    },
+    "object_errors": [
+      {
+        "det_dist_ft": 6.7164179104477615,
+        "gt_dist_ft": 14.495906392593383,
+        "abs_error": 7.779488482145622,
+        "rel_error": 0.5366679579360775,
+        "label": "tv"
+      }
+    ],
+    "mean_object_abs_error_ft": 7.779488482145622,
+    "mean_object_rel_error": 0.5366679579360775
+  },
+  {
+    "idx": 1160,
+    "category": "planar",
+    "frame_shape": [
+      640,
+      480
+    ],
+    "num_detections": 1,
+    "metrics": {
+      "rmse_normalized": 67.26189422607422,
+      "mae_normalized": 53.066322326660156,
+      "delta_1_25": 27.103515625000004,
+      "delta_2_1_5625": 44.029947916666664,
+      "delta_3_1_953": 55.935221354166664
+    },
+    "object_errors": [
+      {
+        "det_dist_ft": 17.142857142857142,
+        "gt_dist_ft": 8.021260127735138,
+        "abs_error": 9.121597015122004,
+        "rel_error": 1.1371775593690359,
+        "label": "book"
+      }
+    ],
+    "mean_object_abs_error_ft": 9.121597015122004,
+    "mean_object_rel_error": 1.1371775593690359
+  },
+  {
+    "idx": 882,
+    "category": "planar",
+    "frame_shape": [
+      640,
+      480
+    ],
+    "num_detections": 0,
+    "metrics": {
+      "rmse_normalized": 38.06107711791992,
+      "mae_normalized": 30.01041030883789,
+      "delta_1_25": 55.79199218749999,
+      "delta_2_1_5625": 77.7626953125,
+      "delta_3_1_953": 86.51725260416666
+    },
+    "object_errors": [],
+    "mean_object_abs_error_ft": null,
+    "mean_object_rel_error": null
+  },
+  {
+    "idx": 805,
+    "category": "planar",
+    "frame_shape": [
+      640,
+      480
+    ],
+    "num_detections": 3,
+    "metrics": {
+      "rmse_normalized": 53.60599899291992,
+      "mae_normalized": 43.01454162597656,
+      "delta_1_25": 34.91569010416667,
+      "delta_2_1_5625": 63.426106770833336,
+      "delta_3_1_953": 74.98404947916667
+    },
+    "object_errors": [
+      {
+        "det_dist_ft": 3.289473684210526,
+        "gt_dist_ft": 8.088151872692109,
+        "abs_error": 4.798678188481583,
+        "rel_error": 0.593297240706283,
+        "label": "refrigerator"
+      },
+      {
+        "det_dist_ft": 5.208333333333333,
+        "gt_dist_ft": 9.646114084835052,
+        "abs_error": 4.437780751501719,
+        "rel_error": 0.4600589120626811,
+        "label": "refrigerator"
+      },
+      {
+        "det_dist_ft": 11.11111111111111,
+        "gt_dist_ft": 8.649089481754302,
+        "abs_error": 2.4620216293568085,
+        "rel_error": 0.2846567415622846,
+        "label": "tv"
+      }
+    ],
+    "mean_object_abs_error_ft": 3.8994935231133696,
+    "mean_object_rel_error": 0.4460042981104162
+  },
+  {
+    "idx": 538,
+    "category": "planar",
+    "frame_shape": [
+      640,
+      480
+    ],
+    "num_detections": 2,
+    "metrics": {
+      "rmse_normalized": 115.37745666503906,
+      "mae_normalized": 101.19279479980469,
+      "delta_1_25": 3.5546875,
+      "delta_2_1_5625": 5.200846354166667,
+      "delta_3_1_953": 6.402669270833333
+    },
+    "object_errors": [
+      {
+        "det_dist_ft": 2.575107296137339,
+        "gt_dist_ft": 3.794280449566841,
+        "abs_error": 1.219173153429502,
+        "rel_error": 0.3213186715200992,
+        "label": "sink"
+      },
+      {
+        "det_dist_ft": 3.8095238095238093,
+        "gt_dist_ft": 7.557761253948212,
+        "abs_error": 3.7482374444244027,
+        "rel_error": 0.49594546830469205,
+        "label": "cat"
+      }
+    ],
+    "mean_object_abs_error_ft": 2.483705298926952,
+    "mean_object_rel_error": 0.40863206991239565
+  },
+  {
+    "idx": 1087,
+    "category": "planar",
+    "frame_shape": [
+      640,
+      480
+    ],
+    "num_detections": 3,
+    "metrics": {
+      "rmse_normalized": 120.75066375732422,
+      "mae_normalized": 105.66239929199219,
+      "delta_1_25": 6.116536458333333,
+      "delta_2_1_5625": 11.809244791666666,
+      "delta_3_1_953": 20.2548828125
+    },
+    "object_errors": [
+      {
+        "det_dist_ft": 0.8530805687203792,
+        "gt_dist_ft": 7.518845364484787,
+        "abs_error": 6.6657647957644075,
+        "rel_error": 0.8865410142959051,
+        "label": "tie"
+      },
+      {
+        "det_dist_ft": 3.435114503816794,
+        "gt_dist_ft": 7.064029057340622,
+        "abs_error": 3.6289145535238276,
+        "rel_error": 0.5137173876362843,
+        "label": "person"
+      },
+      {
+        "det_dist_ft": 8.035714285714286,
+        "gt_dist_ft": 3.5178208788490295,
+        "abs_error": 4.517893406865257,
+        "rel_error": 1.2842875070840543,
+        "label": "person"
+      }
+    ],
+    "mean_object_abs_error_ft": 4.937524252051164,
+    "mean_object_rel_error": 0.8948486363387479
+  },
+  {
+    "idx": 361,
+    "category": "planar",
+    "frame_shape": [
+      640,
+      480
+    ],
+    "num_detections": 8,
+    "metrics": {
+      "rmse_normalized": 62.89425277709961,
+      "mae_normalized": 30.54714584350586,
+      "delta_1_25": 47.701822916666664,
+      "delta_2_1_5625": 68.830078125,
+      "delta_3_1_953": 76.7822265625
+    },
+    "object_errors": [
+      {
+        "det_dist_ft": 3.2432432432432434,
+        "gt_dist_ft": 4.8825975476169585,
+        "abs_error": 1.639354304373715,
+        "rel_error": 0.3357545422054767,
+        "label": "book"
+      },
+      {
+        "det_dist_ft": 3.6,
+        "gt_dist_ft": 5.213120175523758,
+        "abs_error": 1.613120175523758,
+        "rel_error": 0.3094346804237424,
+        "label": "book"
+      },
+      {
+        "det_dist_ft": 4.090909090909091,
+        "gt_dist_ft": 4.929334004764557,
+        "abs_error": 0.8384249138554658,
+        "rel_error": 0.1700888828075086,
+        "label": "book"
+      },
+      {
+        "det_dist_ft": 4.285714285714286,
+        "gt_dist_ft": 4.894926401143074,
+        "abs_error": 0.6092121154287886,
+        "rel_error": 0.1244578703546031,
+        "label": "book"
+      },
+      {
+        "det_dist_ft": 4.615384615384615,
+        "gt_dist_ft": 5.422002782511711,
+        "abs_error": 0.8066181671270964,
+        "rel_error": 0.14876756790475773,
+        "label": "book"
+      },
+      {
+        "det_dist_ft": 9.473684210526315,
+        "gt_dist_ft": 5.61069881316185,
+        "abs_error": 3.862985397364465,
+        "rel_error": 0.6885034335299707,
+        "label": "book"
+      },
+      {
+        "det_dist_ft": 25.714285714285715,
+        "gt_dist_ft": 5.393535306015014,
+        "abs_error": 20.3207504082707,
+        "rel_error": 3.767612383218936,
+        "label": "book"
+      },
+      {
+        "det_dist_ft": 34.61538461538461,
+        "gt_dist_ft": 6.427853488359451,
+        "abs_error": 28.18753112702516,
+        "rel_error": 4.385216803412133,
+        "label": "tv"
+      }
+    ],
+    "mean_object_abs_error_ft": 7.234749576121144,
+    "mean_object_rel_error": 1.241229520482141
+  },
+  {
+    "idx": 1441,
+    "category": "planar",
+    "frame_shape": [
+      640,
+      480
+    ],
+    "num_detections": 3,
+    "metrics": {
+      "rmse_normalized": 106.49422454833984,
+      "mae_normalized": 85.08502960205078,
+      "delta_1_25": 5.2685546875,
+      "delta_2_1_5625": 14.873046875000002,
+      "delta_3_1_953": 24.73046875
+    },
+    "object_errors": [
+      {
+        "det_dist_ft": 1.1180124223602483,
+        "gt_dist_ft": 5.803888267602921,
+        "abs_error": 4.6858758452426725,
+        "rel_error": 0.8073683760245781,
+        "label": "book"
+      },
+      {
+        "det_dist_ft": 1.188118811881188,
+        "gt_dist_ft": 10.859776547784806,
+        "abs_error": 9.671657735903619,
+        "rel_error": 0.8905945433910847,
+        "label": "book"
+      },
+      {
+        "det_dist_ft": 2.360655737704918,
+        "gt_dist_ft": 10.912480509519577,
+        "abs_error": 8.551824771814658,
+        "rel_error": 0.7836737728286813,
+        "label": "laptop"
+      }
+    ],
+    "mean_object_abs_error_ft": 7.6364527843203165,
+    "mean_object_rel_error": 0.8272122307481147
+  },
+  {
+    "idx": 855,
+    "category": "planar",
+    "frame_shape": [
+      640,
+      480
+    ],
+    "num_detections": 0,
+    "metrics": {
+      "rmse_normalized": 36.06141662597656,
+      "mae_normalized": 22.998018264770508,
+      "delta_1_25": 12.3154296875,
+      "delta_2_1_5625": 33.743489583333336,
+      "delta_3_1_953": 59.097330729166664
+    },
+    "object_errors": [],
+    "mean_object_abs_error_ft": null,
+    "mean_object_rel_error": null
+  },
+  {
+    "idx": 910,
+    "category": "planar",
+    "frame_shape": [
+      640,
+      480
+    ],
+    "num_detections": 1,
+    "metrics": {
+      "rmse_normalized": 90.64735412597656,
+      "mae_normalized": 80.08712005615234,
+      "delta_1_25": 7.9345703125,
+      "delta_2_1_5625": 17.609375,
+      "delta_3_1_953": 24.302734375
+    },
+    "object_errors": [
+      {
+        "det_dist_ft": 2.6706231454005933,
+        "gt_dist_ft": 9.689789741687775,
+        "abs_error": 7.019166596287182,
+        "rel_error": 0.7243879158790268,
+        "label": "suitcase"
+      }
+    ],
+    "mean_object_abs_error_ft": 7.019166596287182,
+    "mean_object_rel_error": 0.7243879158790268
+  },
+  {
+    "idx": 459,
+    "category": "planar",
+    "frame_shape": [
+      640,
+      480
+    ],
+    "num_detections": 0,
+    "metrics": {
+      "rmse_normalized": 32.285430908203125,
+      "mae_normalized": 26.51345443725586,
+      "delta_1_25": 33.154622395833336,
+      "delta_2_1_5625": 66.787109375,
+      "delta_3_1_953": 76.48990885416667
+    },
+    "object_errors": [],
+    "mean_object_abs_error_ft": null,
+    "mean_object_rel_error": null
+  },
+  {
+    "idx": 1040,
+    "category": "planar",
+    "frame_shape": [
+      640,
+      480
+    ],
+    "num_detections": 1,
+    "metrics": {
+      "rmse_normalized": 117.14566802978516,
+      "mae_normalized": 100.49962615966797,
+      "delta_1_25": 11.2841796875,
+      "delta_2_1_5625": 17.359700520833332,
+      "delta_3_1_953": 21.685221354166668
+    },
+    "object_errors": [
+      {
+        "det_dist_ft": 9.67741935483871,
+        "gt_dist_ft": 3.3629543962574004,
+        "abs_error": 6.3144649585813095,
+        "rel_error": 1.8776540549014333,
+        "label": "umbrella"
+      }
+    ],
+    "mean_object_abs_error_ft": 6.3144649585813095,
+    "mean_object_rel_error": 1.8776540549014333
+  },
+  {
+    "idx": 542,
+    "category": "planar",
+    "frame_shape": [
+      640,
+      480
+    ],
+    "num_detections": 3,
+    "metrics": {
+      "rmse_normalized": 92.28890228271484,
+      "mae_normalized": 82.34678649902344,
+      "delta_1_25": 3.7639973958333335,
+      "delta_2_1_5625": 7.629557291666666,
+      "delta_3_1_953": 16.009114583333332
+    },
+    "object_errors": [
+      {
+        "det_dist_ft": 0.9022556390977443,
+        "gt_dist_ft": 6.890865825529098,
+        "abs_error": 5.9886101864313535,
+        "rel_error": 0.8690649822617222,
+        "label": "mouse"
+      },
+      {
+        "det_dist_ft": 2.2004889975550124,
+        "gt_dist_ft": 6.605097526493072,
+        "abs_error": 4.404608528938059,
+        "rel_error": 0.6668498854515255,
+        "label": "suitcase"
+      },
+      {
+        "det_dist_ft": 2.4128686327077746,
+        "gt_dist_ft": 6.531867507886886,
+        "abs_error": 4.118998875179112,
+        "rel_error": 0.6306004936881584,
+        "label": "suitcase"
+      }
+    ],
+    "mean_object_abs_error_ft": 4.8374058635161745,
+    "mean_object_rel_error": 0.722171787133802
+  },
+  {
+    "idx": 1103,
+    "category": "planar",
+    "frame_shape": [
+      640,
+      480
+    ],
+    "num_detections": 0,
+    "metrics": {
+      "rmse_normalized": 71.28091430664062,
+      "mae_normalized": 54.76907730102539,
+      "delta_1_25": 33.110677083333336,
+      "delta_2_1_5625": 54.11100260416667,
+      "delta_3_1_953": 66.20279947916666
+    },
+    "object_errors": [],
+    "mean_object_abs_error_ft": null,
+    "mean_object_rel_error": null
+  },
+  {
+    "idx": 385,
+    "category": "planar",
+    "frame_shape": [
+      640,
+      480
+    ],
+    "num_detections": 2,
+    "metrics": {
+      "rmse_normalized": 60.75770568847656,
+      "mae_normalized": 50.391666412353516,
+      "delta_1_25": 16.593424479166664,
+      "delta_2_1_5625": 38.422526041666664,
+      "delta_3_1_953": 45.309895833333336
+    },
+    "object_errors": [
+      {
+        "det_dist_ft": 1.8848167539267016,
+        "gt_dist_ft": 9.172052203845977,
+        "abs_error": 7.287235449919276,
+        "rel_error": 0.7945043582355136,
+        "label": "book"
+      },
+      {
+        "det_dist_ft": 3.103448275862069,
+        "gt_dist_ft": 6.477198626565933,
+        "abs_error": 3.373750350703864,
+        "rel_error": 0.5208656620265715,
+        "label": "person"
+      }
+    ],
+    "mean_object_abs_error_ft": 5.33049290031157,
+    "mean_object_rel_error": 0.6576850101310425
+  },
+  {
+    "idx": 1177,
+    "category": "planar",
+    "frame_shape": [
+      640,
+      480
+    ],
+    "num_detections": 0,
+    "metrics": {
+      "rmse_normalized": 91.32249450683594,
+      "mae_normalized": 76.72174072265625,
+      "delta_1_25": 6.131510416666667,
+      "delta_2_1_5625": 14.723307291666668,
+      "delta_3_1_953": 27.162434895833332
+    },
+    "object_errors": [],
+    "mean_object_abs_error_ft": null,
+    "mean_object_rel_error": null
+  },
+  {
+    "idx": 483,
+    "category": "planar",
+    "frame_shape": [
+      640,
+      480
+    ],
+    "num_detections": 2,
+    "metrics": {
+      "rmse_normalized": 59.71847915649414,
+      "mae_normalized": 44.07207107543945,
+      "delta_1_25": 21.569010416666668,
+      "delta_2_1_5625": 41.1171875,
+      "delta_3_1_953": 60.844401041666664
+    },
+    "object_errors": [
+      {
+        "det_dist_ft": 2.6470588235294117,
+        "gt_dist_ft": 8.128650961694717,
+        "abs_error": 5.481592138165306,
+        "rel_error": 0.6743544733310171,
+        "label": "backpack"
+      },
+      {
+        "det_dist_ft": 7.659574468085107,
+        "gt_dist_ft": 11.716358679885865,
+        "abs_error": 4.056784211800758,
+        "rel_error": 0.34624957485854957,
+        "label": "book"
+      }
+    ],
+    "mean_object_abs_error_ft": 4.769188174983032,
+    "mean_object_rel_error": 0.5103020240947833
+  },
+  {
+    "idx": 1217,
+    "category": "mixed",
+    "frame_shape": [
+      640,
+      480
+    ],
+    "num_detections": 6,
+    "metrics": {
+      "rmse_normalized": 91.65544891357422,
+      "mae_normalized": 76.98855590820312,
+      "delta_1_25": 9.903645833333332,
+      "delta_2_1_5625": 17.403645833333332,
+      "delta_3_1_953": 32.97265625
+    },
+    "object_errors": [
+      {
+        "det_dist_ft": 2.4193548387096775,
+        "gt_dist_ft": 4.445865618805885,
+        "abs_error": 2.0265107800962077,
+        "rel_error": 0.4558191708548555,
+        "label": "cell phone"
+      },
+      {
+        "det_dist_ft": 4.235294117647059,
+        "gt_dist_ft": 7.059628325815201,
+        "abs_error": 2.8243342081681417,
+        "rel_error": 0.40006839989582677,
+        "label": "laptop"
+      },
+      {
+        "det_dist_ft": 6.081081081081081,
+        "gt_dist_ft": 11.78503387096405,
+        "abs_error": 5.703952789882969,
+        "rel_error": 0.4839996942169475,
+        "label": "tv"
+      },
+      {
+        "det_dist_ft": 6.569343065693431,
+        "gt_dist_ft": 6.391240043482781,
+        "abs_error": 0.17810302221065033,
+        "rel_error": 0.02786673963095221,
+        "label": "suitcase"
+      },
+      {
+        "det_dist_ft": 8.571428571428571,
+        "gt_dist_ft": 6.138242958030701,
+        "abs_error": 2.43318561339787,
+        "rel_error": 0.39639773629594094,
+        "label": "suitcase"
+      },
+      {
+        "det_dist_ft": 10.588235294117647,
+        "gt_dist_ft": 7.05813664522171,
+        "abs_error": 3.5300986488959367,
+        "rel_error": 0.5001459770952124,
+        "label": "tv"
+      }
+    ],
+    "mean_object_abs_error_ft": 2.7826975104419627,
+    "mean_object_rel_error": 0.3773829529982892
+  },
+  {
+    "idx": 30,
+    "category": "mixed",
+    "frame_shape": [
+      640,
+      480
+    ],
+    "num_detections": 2,
+    "metrics": {
+      "rmse_normalized": 83.01798248291016,
+      "mae_normalized": 62.97103500366211,
+      "delta_1_25": 26.453450520833332,
+      "delta_2_1_5625": 39.58463541666667,
+      "delta_3_1_953": 50.49153645833333
+    },
+    "object_errors": [
+      {
+        "det_dist_ft": 6.923076923076923,
+        "gt_dist_ft": 13.073148169555664,
+        "abs_error": 6.15007124647874,
+        "rel_error": 0.47043536619594295,
+        "label": "cup"
+      },
+      {
+        "det_dist_ft": 19.35483870967742,
+        "gt_dist_ft": 9.983681324920655,
+        "abs_error": 9.371157384756765,
+        "rel_error": 0.9386474868108075,
+        "label": "microwave"
+      }
+    ],
+    "mean_object_abs_error_ft": 7.760614315617753,
+    "mean_object_rel_error": 0.7045414265033751
+  },
+  {
+    "idx": 799,
+    "category": "mixed",
+    "frame_shape": [
+      640,
+      480
+    ],
+    "num_detections": 2,
+    "metrics": {
+      "rmse_normalized": 45.2916374206543,
+      "mae_normalized": 38.16040802001953,
+      "delta_1_25": 28.986328125,
+      "delta_2_1_5625": 52.15494791666667,
+      "delta_3_1_953": 63.794596354166664
+    },
+    "object_errors": [
+      {
+        "det_dist_ft": 12.244897959183673,
+        "gt_dist_ft": 6.740662898101807,
+        "abs_error": 5.504235061081866,
+        "rel_error": 0.8165717740657046,
+        "label": "microwave"
+      },
+      {
+        "det_dist_ft": 16.304347826086957,
+        "gt_dist_ft": 6.741568701000213,
+        "abs_error": 9.562779125086744,
+        "rel_error": 1.4184798151901887,
+        "label": "refrigerator"
+      }
+    ],
+    "mean_object_abs_error_ft": 7.533507093084305,
+    "mean_object_rel_error": 1.1175257946279467
+  },
+  {
+    "idx": 1305,
+    "category": "mixed",
+    "frame_shape": [
+      640,
+      480
+    ],
+    "num_detections": 1,
+    "metrics": {
+      "rmse_normalized": 47.653316497802734,
+      "mae_normalized": 43.12347412109375,
+      "delta_1_25": 11.2744140625,
+      "delta_2_1_5625": 17.301106770833332,
+      "delta_3_1_953": 21.808919270833332
+    },
+    "object_errors": [
+      {
+        "det_dist_ft": 9.0,
+        "gt_dist_ft": 16.151735992851258,
+        "abs_error": 7.151735992851258,
+        "rel_error": 0.44278435432678004,
+        "label": "bottle"
+      }
+    ],
+    "mean_object_abs_error_ft": 7.151735992851258,
+    "mean_object_rel_error": 0.44278435432678004
+  },
+  {
+    "idx": 1218,
+    "category": "mixed",
+    "frame_shape": [
+      640,
+      480
+    ],
+    "num_detections": 4,
+    "metrics": {
+      "rmse_normalized": 65.57645416259766,
+      "mae_normalized": 49.64252471923828,
+      "delta_1_25": 13.584960937500002,
+      "delta_2_1_5625": 24.278645833333336,
+      "delta_3_1_953": 37.322591145833336
+    },
+    "object_errors": [
+      {
+        "det_dist_ft": 2.8938906752411575,
+        "gt_dist_ft": 8.442274655389786,
+        "abs_error": 5.548383980148628,
+        "rel_error": 0.6572143417066375,
+        "label": "person"
+      },
+      {
+        "det_dist_ft": 7.346938775510204,
+        "gt_dist_ft": 16.094474856948853,
+        "abs_error": 8.74753608143865,
+        "rel_error": 0.5435117429545623,
+        "label": "book"
+      },
+      {
+        "det_dist_ft": 8.78048780487805,
+        "gt_dist_ft": 16.35889421081543,
+        "abs_error": 7.578406405937379,
+        "rel_error": 0.4632590875810563,
+        "label": "book"
+      },
+      {
+        "det_dist_ft": 29.032258064516128,
+        "gt_dist_ft": 23.108881090393066,
+        "abs_error": 5.923376974123062,
+        "rel_error": 0.2563246983249897,
+        "label": "tv"
+      }
+    ],
+    "mean_object_abs_error_ft": 6.94942586041193,
+    "mean_object_rel_error": 0.4800774676418115
+  },
+  {
+    "idx": 1188,
+    "category": "mixed",
+    "frame_shape": [
+      640,
+      480
+    ],
+    "num_detections": 4,
+    "metrics": {
+      "rmse_normalized": 61.47542190551758,
+      "mae_normalized": 55.21274185180664,
+      "delta_1_25": 11.60546875,
+      "delta_2_1_5625": 37.670247395833336,
+      "delta_3_1_953": 56.786458333333336
+    },
+    "object_errors": [
+      {
+        "det_dist_ft": 3.468208092485549,
+        "gt_dist_ft": 15.459762026672363,
+        "abs_error": 11.991553934186815,
+        "rel_error": 0.7756622588043768,
+        "label": "potted plant"
+      },
+      {
+        "det_dist_ft": 7.659574468085107,
+        "gt_dist_ft": 8.052729347429276,
+        "abs_error": 0.39315487934416904,
+        "rel_error": 0.048822562187524454,
+        "label": "book"
+      },
+      {
+        "det_dist_ft": 8.0,
+        "gt_dist_ft": 8.159366910066604,
+        "abs_error": 0.15936691006660375,
+        "rel_error": 0.019531773950499164,
+        "label": "book"
+      },
+      {
+        "det_dist_ft": 8.61244019138756,
+        "gt_dist_ft": 7.351706738824844,
+        "abs_error": 1.2607334525627154,
+        "rel_error": 0.17148853964817443,
+        "label": "couch"
+      }
+    ],
+    "mean_object_abs_error_ft": 3.451202294040076,
+    "mean_object_rel_error": 0.2538762836476437
+  },
+  {
+    "idx": 119,
+    "category": "mixed",
+    "frame_shape": [
+      640,
+      480
+    ],
+    "num_detections": 2,
+    "metrics": {
+      "rmse_normalized": 71.38766479492188,
+      "mae_normalized": 56.79707717895508,
+      "delta_1_25": 20.458658854166668,
+      "delta_2_1_5625": 31.154947916666664,
+      "delta_3_1_953": 42.21484375
+    },
+    "object_errors": [
+      {
+        "det_dist_ft": 4.6875,
+        "gt_dist_ft": 6.089828653545379,
+        "abs_error": 1.4023286535453794,
+        "rel_error": 0.23027390971484413,
+        "label": "vase"
+      },
+      {
+        "det_dist_ft": 28.125,
+        "gt_dist_ft": 6.074046719799042,
+        "abs_error": 22.050953280200957,
+        "rel_error": 3.630356218420807,
+        "label": "umbrella"
+      }
+    ],
+    "mean_object_abs_error_ft": 11.726640966873168,
+    "mean_object_rel_error": 1.9303150640678257
+  },
+  {
+    "idx": 1072,
+    "category": "mixed",
+    "frame_shape": [
+      640,
+      480
+    ],
+    "num_detections": 19,
+    "metrics": {
+      "rmse_normalized": 92.73660278320312,
+      "mae_normalized": 81.37968444824219,
+      "delta_1_25": 7.660481770833333,
+      "delta_2_1_5625": 12.556640625000002,
+      "delta_3_1_953": 17.65234375
+    },
+    "object_errors": [
+      {
+        "det_dist_ft": 4.556962025316456,
+        "gt_dist_ft": 4.854785174684524,
+        "abs_error": 0.2978231493680683,
+        "rel_error": 0.061346308570166874,
+        "label": "book"
+      },
+      {
+        "det_dist_ft": 4.864864864864865,
+        "gt_dist_ft": 4.938162063064575,
+        "abs_error": 0.07329719819971015,
+        "rel_error": 0.014843011886536308,
+        "label": "book"
+      },
+      {
+        "det_dist_ft": 4.931506849315069,
+        "gt_dist_ft": 5.145120425553322,
+        "abs_error": 0.21361357623825317,
+        "rel_error": 0.04151770193314387,
+        "label": "book"
+      },
+      {
+        "det_dist_ft": 5.0,
+        "gt_dist_ft": 8.392853642501832,
+        "abs_error": 3.392853642501832,
+        "rel_error": 0.4042550706854044,
+        "label": "book"
+      },
+      {
+        "det_dist_ft": 5.714285714285714,
+        "gt_dist_ft": 8.778597394256591,
+        "abs_error": 3.064311679970877,
+        "rel_error": 0.3490662052659696,
+        "label": "book"
+      },
+      {
+        "det_dist_ft": 5.806451612903226,
+        "gt_dist_ft": 5.334623700237274,
+        "abs_error": 0.4718279126659519,
+        "rel_error": 0.08844633458306832,
+        "label": "book"
+      },
+      {
+        "det_dist_ft": 6.101694915254237,
+        "gt_dist_ft": 8.81188291302681,
+        "abs_error": 2.7101879977725734,
+        "rel_error": 0.30756060021701376,
+        "label": "book"
+      },
+      {
+        "det_dist_ft": 6.101694915254237,
+        "gt_dist_ft": 5.2999798682260515,
+        "abs_error": 0.8017150470281855,
+        "rel_error": 0.1512675645872833,
+        "label": "book"
+      },
+      {
+        "det_dist_ft": 7.826086956521739,
+        "gt_dist_ft": 6.720518561277389,
+        "abs_error": 1.10556839524435,
+        "rel_error": 0.16450641199244173,
+        "label": "book"
+      },
+      {
+        "det_dist_ft": 8.181818181818182,
+        "gt_dist_ft": 6.390921682705879,
+        "abs_error": 1.7908964991123026,
+        "rel_error": 0.2802250736319534,
+        "label": "book"
+      },
+      {
+        "det_dist_ft": 9.0,
+        "gt_dist_ft": 8.831595468158723,
+        "abs_error": 0.16840453184127746,
+        "rel_error": 0.01906841549167873,
+        "label": "book"
+      },
+      {
+        "det_dist_ft": 10.285714285714286,
+        "gt_dist_ft": 6.178774899988174,
+        "abs_error": 4.106939385726112,
+        "rel_error": 0.6646850633341526,
+        "label": "book"
+      },
+      {
+        "det_dist_ft": 12.857142857142858,
+        "gt_dist_ft": 5.195941208982467,
+        "abs_error": 7.66120164816039,
+        "rel_error": 1.474458878579325,
+        "label": "book"
+      },
+      {
+        "det_dist_ft": 12.857142857142858,
+        "gt_dist_ft": 4.677954927339554,
+        "abs_error": 8.179187929803303,
+        "rel_error": 1.748453770257887,
+        "label": "book"
+      },
+      {
+        "det_dist_ft": 12.949640287769784,
+        "gt_dist_ft": 5.747178200907707,
+        "abs_error": 7.202462086862076,
+        "rel_error": 1.2532171154401515,
+        "label": "tv"
+      },
+      {
+        "det_dist_ft": 16.363636363636363,
+        "gt_dist_ft": 4.625738284435272,
+        "abs_error": 11.737898079201091,
+        "rel_error": 2.537518847250153,
+        "label": "book"
+      },
+      {
+        "det_dist_ft": 17.142857142857142,
+        "gt_dist_ft": 4.652985899429321,
+        "abs_error": 12.489871243427821,
+        "rel_error": 2.6842701683148613,
+        "label": "book"
+      },
+      {
+        "det_dist_ft": 18.94736842105263,
+        "gt_dist_ft": 4.639981604795456,
+        "abs_error": 14.307386816257175,
+        "rel_error": 3.0835007624750888,
+        "label": "book"
+      },
+      {
+        "det_dist_ft": 21.176470588235293,
+        "gt_dist_ft": 5.614637256679535,
+        "abs_error": 15.561833331555759,
+        "rel_error": 2.7716542708155187,
+        "label": "book"
+      }
+    ],
+    "mean_object_abs_error_ft": 5.0177515868914275,
+    "mean_object_rel_error": 0.9526242934374631
+  },
+  {
+    "idx": 862,
+    "category": "mixed",
+    "frame_shape": [
+      640,
+      480
+    ],
+    "num_detections": 4,
+    "metrics": {
+      "rmse_normalized": 107.335205078125,
+      "mae_normalized": 87.07225799560547,
+      "delta_1_25": 8.409830729166666,
+      "delta_2_1_5625": 19.1943359375,
+      "delta_3_1_953": 30.1220703125
+    },
+    "object_errors": [
+      {
+        "det_dist_ft": 3.6,
+        "gt_dist_ft": 4.674081407518387,
+        "abs_error": 1.074081407518387,
+        "rel_error": 0.22979518623503176,
+        "label": "chair"
+      },
+      {
+        "det_dist_ft": 6.617647058823529,
+        "gt_dist_ft": 4.153538070888519,
+        "abs_error": 2.4641089879350098,
+        "rel_error": 0.5932554236605061,
+        "label": "person"
+      },
+      {
+        "det_dist_ft": 6.7669172932330826,
+        "gt_dist_ft": 4.003553380947113,
+        "abs_error": 2.7633639122859694,
+        "rel_error": 0.6902278174775444,
+        "label": "person"
+      },
+      {
+        "det_dist_ft": 10.619469026548673,
+        "gt_dist_ft": 9.640591659564972,
+        "abs_error": 0.978877366983701,
+        "rel_error": 0.10153706344490815,
+        "label": "microwave"
+      }
+    ],
+    "mean_object_abs_error_ft": 1.8201079186807667,
+    "mean_object_rel_error": 0.40370387270449765
+  },
+  {
+    "idx": 619,
+    "category": "mixed",
+    "frame_shape": [
+      640,
+      480
+    ],
+    "num_detections": 3,
+    "metrics": {
+      "rmse_normalized": 105.59160614013672,
+      "mae_normalized": 90.48867797851562,
+      "delta_1_25": 16.6640625,
+      "delta_2_1_5625": 25.6474609375,
+      "delta_3_1_953": 33.62630208333333
+    },
+    "object_errors": [
+      {
+        "det_dist_ft": 3.592814371257485,
+        "gt_dist_ft": 5.08847058927536,
+        "abs_error": 1.4956562180178752,
+        "rel_error": 0.29393040438715967,
+        "label": "traffic light"
+      },
+      {
+        "det_dist_ft": 10.526315789473685,
+        "gt_dist_ft": 4.882157943792343,
+        "abs_error": 5.644157845681342,
+        "rel_error": 1.1560785027157674,
+        "label": "sink"
+      },
+      {
+        "det_dist_ft": 10.526315789473685,
+        "gt_dist_ft": 9.739834960718154,
+        "abs_error": 0.7864808287555309,
+        "rel_error": 0.08074888660100467,
+        "label": "potted plant"
+      }
+    ],
+    "mean_object_abs_error_ft": 2.642098297484916,
+    "mean_object_rel_error": 0.5102525979013105
+  },
+  {
+    "idx": 480,
+    "category": "mixed",
+    "frame_shape": [
+      640,
+      480
+    ],
+    "num_detections": 15,
+    "metrics": {
+      "rmse_normalized": 84.21883392333984,
+      "mae_normalized": 67.42277526855469,
+      "delta_1_25": 17.282877604166664,
+      "delta_2_1_5625": 34.5771484375,
+      "delta_3_1_953": 49.27701822916667
+    },
+    "object_errors": [
+      {
+        "det_dist_ft": 3.956043956043956,
+        "gt_dist_ft": 4.95484979970932,
+        "abs_error": 0.9988058436653642,
+        "rel_error": 0.20158145736808405,
+        "label": "book"
+      },
+      {
+        "det_dist_ft": 3.956043956043956,
+        "gt_dist_ft": 5.066353119626045,
+        "abs_error": 1.1103091635820892,
+        "rel_error": 0.21915352865574492,
+        "label": "book"
+      },
+      {
+        "det_dist_ft": 4.137931034482759,
+        "gt_dist_ft": 5.161379509358406,
+        "abs_error": 1.0234484748756474,
+        "rel_error": 0.19828971557312763,
+        "label": "book"
+      },
+      {
+        "det_dist_ft": 4.337349397590361,
+        "gt_dist_ft": 5.422716552066803,
+        "abs_error": 1.085367154476442,
+        "rel_error": 0.2001519246036873,
+        "label": "book"
+      },
+      {
+        "det_dist_ft": 4.556962025316456,
+        "gt_dist_ft": 5.853181779737472,
+        "abs_error": 1.2962197544210161,
+        "rel_error": 0.22145557804274352,
+        "label": "book"
+      },
+      {
+        "det_dist_ft": 4.556962025316456,
+        "gt_dist_ft": 5.323309377245903,
+        "abs_error": 0.766347351929447,
+        "rel_error": 0.14396070143981163,
+        "label": "book"
+      },
+      {
+        "det_dist_ft": 4.675324675324675,
+        "gt_dist_ft": 5.432695637106895,
+        "abs_error": 0.75737096178222,
+        "rel_error": 0.1394097907140528,
+        "label": "book"
+      },
+      {
+        "det_dist_ft": 4.7368421052631575,
+        "gt_dist_ft": 5.971787986717224,
+        "abs_error": 1.2349458814540668,
+        "rel_error": 0.20679667198515764,
+        "label": "book"
+      },
+      {
+        "det_dist_ft": 4.931506849315069,
+        "gt_dist_ft": 5.507892530832291,
+        "abs_error": 0.5763856815172224,
+        "rel_error": 0.10464722728170686,
+        "label": "book"
+      },
+      {
+        "det_dist_ft": 5.142857142857143,
+        "gt_dist_ft": 5.645031324315071,
+        "abs_error": 0.5021741814579279,
+        "rel_error": 0.08895861734103987,
+        "label": "book"
+      },
+      {
+        "det_dist_ft": 5.217391304347826,
+        "gt_dist_ft": 5.839593171834946,
+        "abs_error": 0.6222018674871199,
+        "rel_error": 0.10654883810880417,
+        "label": "book"
+      },
+      {
+        "det_dist_ft": 5.294117647058823,
+        "gt_dist_ft": 5.762283911333084,
+        "abs_error": 0.46816626427426034,
+        "rel_error": 0.08124665002248245,
+        "label": "book"
+      },
+      {
+        "det_dist_ft": 5.901639344262295,
+        "gt_dist_ft": 5.6953616600608825,
+        "abs_error": 0.2062776842014129,
+        "rel_error": 0.03621854001791483,
+        "label": "book"
+      },
+      {
+        "det_dist_ft": 15.652173913043478,
+        "gt_dist_ft": 5.243966362395287,
+        "abs_error": 10.408207550648193,
+        "rel_error": 1.9847967800262616,
+        "label": "book"
+      },
+      {
+        "det_dist_ft": 23.076923076923077,
+        "gt_dist_ft": 6.705186400127411,
+        "abs_error": 16.371736676795667,
+        "rel_error": 2.4416527296667807,
+        "label": "tv"
+      }
+    ],
+    "mean_object_abs_error_ft": 2.495197632837873,
+    "mean_object_rel_error": 0.42499125005649335
+  },
+  {
+    "idx": 186,
+    "category": "mixed",
+    "frame_shape": [
+      640,
+      480
+    ],
+    "num_detections": 1,
+    "metrics": {
+      "rmse_normalized": 118.72916412353516,
+      "mae_normalized": 102.98817443847656,
+      "delta_1_25": 3.5201822916666665,
+      "delta_2_1_5625": 9.271809895833332,
+      "delta_3_1_953": 17.100260416666664
+    },
+    "object_errors": [
+      {
+        "det_dist_ft": 10.084033613445378,
+        "gt_dist_ft": 5.313822304315567,
+        "abs_error": 4.770211309129811,
+        "rel_error": 0.897698687676427,
+        "label": "oven"
+      }
+    ],
+    "mean_object_abs_error_ft": 4.770211309129811,
+    "mean_object_rel_error": 0.897698687676427
+  },
+  {
+    "idx": 913,
+    "category": "mixed",
+    "frame_shape": [
+      640,
+      480
+    ],
+    "num_detections": 3,
+    "metrics": {
+      "rmse_normalized": 91.69248962402344,
+      "mae_normalized": 76.22331237792969,
+      "delta_1_25": 5.651041666666667,
+      "delta_2_1_5625": 15.01171875,
+      "delta_3_1_953": 22.986002604166668
+    },
+    "object_errors": [
+      {
+        "det_dist_ft": 2.8125,
+        "gt_dist_ft": 9.211846518745423,
+        "abs_error": 6.399346518745423,
+        "rel_error": 0.6946866196395293,
+        "label": "person"
+      },
+      {
+        "det_dist_ft": 4.477611940298507,
+        "gt_dist_ft": 10.732416592760085,
+        "abs_error": 6.254804652461578,
+        "rel_error": 0.5827955519990687,
+        "label": "handbag"
+      },
+      {
+        "det_dist_ft": 5.373134328358209,
+        "gt_dist_ft": 10.732416592760085,
+        "abs_error": 5.359282264401876,
+        "rel_error": 0.4993546623988824,
+        "label": "backpack"
+      }
+    ],
+    "mean_object_abs_error_ft": 6.004477811869626,
+    "mean_object_rel_error": 0.5922789446791601
+  },
+  {
+    "idx": 905,
+    "category": "mixed",
+    "frame_shape": [
+      640,
+      480
+    ],
+    "num_detections": 2,
+    "metrics": {
+      "rmse_normalized": 37.437381744384766,
+      "mae_normalized": 31.1939640045166,
+      "delta_1_25": 28.580729166666668,
+      "delta_2_1_5625": 50.28515624999999,
+      "delta_3_1_953": 73.1396484375
+    },
+    "object_errors": [
+      {
+        "det_dist_ft": 4.838709677419355,
+        "gt_dist_ft": 2.8165178468084333,
+        "abs_error": 2.0221918306109217,
+        "rel_error": 0.7179758626072225,
+        "label": "chair"
+      },
+      {
+        "det_dist_ft": 5.333333333333333,
+        "gt_dist_ft": 7.234627412033081,
+        "abs_error": 1.901294078699748,
+        "rel_error": 0.2628046989036917,
+        "label": "backpack"
+      }
+    ],
+    "mean_object_abs_error_ft": 1.9617429546553349,
+    "mean_object_rel_error": 0.4903902807554571
+  },
+  {
+    "idx": 490,
+    "category": "mixed",
+    "frame_shape": [
+      640,
+      480
+    ],
+    "num_detections": 0,
+    "metrics": {
+      "rmse_normalized": 43.47248458862305,
+      "mae_normalized": 32.9905891418457,
+      "delta_1_25": 33.425455729166664,
+      "delta_2_1_5625": 61.719401041666664,
+      "delta_3_1_953": 77.78157552083333
+    },
+    "object_errors": [],
+    "mean_object_abs_error_ft": null,
+    "mean_object_rel_error": null
+  },
+  {
+    "idx": 223,
+    "category": "mixed",
+    "frame_shape": [
+      640,
+      480
+    ],
+    "num_detections": 2,
+    "metrics": {
+      "rmse_normalized": 66.13052368164062,
+      "mae_normalized": 59.2089729309082,
+      "delta_1_25": 24.205403645833336,
+      "delta_2_1_5625": 37.265625,
+      "delta_3_1_953": 59.23437499999999
+    },
+    "object_errors": [
+      {
+        "det_dist_ft": 5.8441558441558445,
+        "gt_dist_ft": 7.650481679134369,
+        "abs_error": 1.8063258349785247,
+        "rel_error": 0.23610615785212957,
+        "label": "chair"
+      },
+      {
+        "det_dist_ft": 10.0,
+        "gt_dist_ft": 4.503619940137863,
+        "abs_error": 5.496380059862137,
+        "rel_error": 1.2204360343279508,
+        "label": "person"
+      }
+    ],
+    "mean_object_abs_error_ft": 3.651352947420331,
+    "mean_object_rel_error": 0.7282710960900401
+  },
+  {
+    "idx": 860,
+    "category": "mixed",
+    "frame_shape": [
+      640,
+      480
+    ],
+    "num_detections": 2,
+    "metrics": {
+      "rmse_normalized": 85.01378631591797,
+      "mae_normalized": 64.93670654296875,
+      "delta_1_25": 12.330729166666666,
+      "delta_2_1_5625": 33.7900390625,
+      "delta_3_1_953": 46.94368489583333
+    },
+    "object_errors": [
+      {
+        "det_dist_ft": 0.5309734513274337,
+        "gt_dist_ft": 3.674307325000763,
+        "abs_error": 3.1433338736733294,
+        "rel_error": 0.8554901905688242,
+        "label": "fork"
+      },
+      {
+        "det_dist_ft": 1.4285714285714286,
+        "gt_dist_ft": 3.9682962937784194,
+        "abs_error": 2.539724865206991,
+        "rel_error": 0.6400038397306236,
+        "label": "fork"
+      }
+    ],
+    "mean_object_abs_error_ft": 2.84152936944016,
+    "mean_object_rel_error": 0.7477470151497239
+  },
+  {
+    "idx": 212,
+    "category": "mixed",
+    "frame_shape": [
+      640,
+      480
+    ],
+    "num_detections": 2,
+    "metrics": {
+      "rmse_normalized": 67.88575744628906,
+      "mae_normalized": 55.43600845336914,
+      "delta_1_25": 17.3251953125,
+      "delta_2_1_5625": 33.92740885416667,
+      "delta_3_1_953": 51.147786458333336
+    },
+    "object_errors": [
+      {
+        "det_dist_ft": 3.5714285714285716,
+        "gt_dist_ft": 3.109285780763626,
+        "abs_error": 0.46214279066494557,
+        "rel_error": 0.1486331020210839,
+        "label": "chair"
+      },
+      {
+        "det_dist_ft": 4.591836734693878,
+        "gt_dist_ft": 8.77441724685669,
+        "abs_error": 4.1825805121628115,
+        "rel_error": 0.4766790083593485,
+        "label": "person"
+      }
+    ],
+    "mean_object_abs_error_ft": 2.3223616514138783,
+    "mean_object_rel_error": 0.3126560551902162
+  },
+  {
+    "idx": 125,
+    "category": "mixed",
+    "frame_shape": [
+      640,
+      480
+    ],
+    "num_detections": 3,
+    "metrics": {
+      "rmse_normalized": 144.51646423339844,
+      "mae_normalized": 129.2884521484375,
+      "delta_1_25": 2.76953125,
+      "delta_2_1_5625": 4.965169270833333,
+      "delta_3_1_953": 7.664388020833333
+    },
+    "object_errors": [
+      {
+        "det_dist_ft": 3.303964757709251,
+        "gt_dist_ft": 6.89082280380249,
+        "abs_error": 3.5868580460932393,
+        "rel_error": 0.5205268148984967,
+        "label": "refrigerator"
+      },
+      {
+        "det_dist_ft": 8.955223880597014,
+        "gt_dist_ft": 7.636809374418259,
+        "abs_error": 1.3184145061787556,
+        "rel_error": 0.17263944162272443,
+        "label": "sink"
+      },
+      {
+        "det_dist_ft": 9.022556390977444,
+        "gt_dist_ft": 7.632048042602539,
+        "abs_error": 1.3905083483749046,
+        "rel_error": 0.18219334320394806,
+        "label": "microwave"
+      }
+    ],
+    "mean_object_abs_error_ft": 2.0985936335489668,
+    "mean_object_rel_error": 0.29178653324172305
+  },
+  {
+    "idx": 79,
+    "category": "mixed",
+    "frame_shape": [
+      640,
+      480
+    ],
+    "num_detections": 2,
+    "metrics": {
+      "rmse_normalized": 55.625328063964844,
+      "mae_normalized": 41.91500473022461,
+      "delta_1_25": 37.1572265625,
+      "delta_2_1_5625": 51.915690104166664,
+      "delta_3_1_953": 57.463541666666664
+    },
+    "object_errors": [
+      {
+        "det_dist_ft": 5.373134328358209,
+        "gt_dist_ft": 6.534805891814232,
+        "abs_error": 1.1616715634560224,
+        "rel_error": 0.17776680481224091,
+        "label": "book"
+      },
+      {
+        "det_dist_ft": 12.0,
+        "gt_dist_ft": 4.483791617450714,
+        "abs_error": 7.516208382549286,
+        "rel_error": 1.6763063549377593,
+        "label": "clock"
+      }
+    ],
+    "mean_object_abs_error_ft": 4.338939973002654,
+    "mean_object_rel_error": 0.9270365798750001
+  },
+  {
+    "idx": 121,
+    "category": "mixed",
+    "frame_shape": [
+      640,
+      480
+    ],
+    "num_detections": 2,
+    "metrics": {
+      "rmse_normalized": 132.48333740234375,
+      "mae_normalized": 111.79623413085938,
+      "delta_1_25": 24.764322916666668,
+      "delta_2_1_5625": 35.370442708333336,
+      "delta_3_1_953": 38.648111979166664
+    },
+    "object_errors": [
+      {
+        "det_dist_ft": 12.5,
+        "gt_dist_ft": 6.52380484521389,
+        "abs_error": 5.97619515478611,
+        "rel_error": 0.9160597682762495,
+        "label": "microwave"
+      },
+      {
+        "det_dist_ft": 13.043478260869565,
+        "gt_dist_ft": 8.501449867019653,
+        "abs_error": 4.542028393849911,
+        "rel_error": 0.5342651506386177,
+        "label": "microwave"
+      }
+    ],
+    "mean_object_abs_error_ft": 5.2591117743180105,
+    "mean_object_rel_error": 0.7251624594574335
+  },
+  {
+    "idx": 161,
+    "category": "mixed",
+    "frame_shape": [
+      640,
+      480
+    ],
+    "num_detections": 2,
+    "metrics": {
+      "rmse_normalized": 53.54740524291992,
+      "mae_normalized": 37.39922332763672,
+      "delta_1_25": 33.063802083333336,
+      "delta_2_1_5625": 52.070638020833336,
+      "delta_3_1_953": 63.279622395833336
+    },
+    "object_errors": [
+      {
+        "det_dist_ft": 6.382978723404255,
+        "gt_dist_ft": 5.364034134759903,
+        "abs_error": 1.0189445886443522,
+        "rel_error": 0.18995863244818084,
+        "label": "bed"
+      },
+      {
+        "det_dist_ft": 7.159904534606206,
+        "gt_dist_ft": 6.114365508656502,
+        "abs_error": 1.0455390259497035,
+        "rel_error": 0.17099714180800385,
+        "label": "bed"
+      }
+    ],
+    "mean_object_abs_error_ft": 1.0322418072970279,
+    "mean_object_rel_error": 0.18047788712809235
+  },
+  {
+    "idx": 1090,
+    "category": "mixed",
+    "frame_shape": [
+      640,
+      480
+    ],
+    "num_detections": 2,
+    "metrics": {
+      "rmse_normalized": 83.62648010253906,
+      "mae_normalized": 57.94692611694336,
+      "delta_1_25": 31.138997395833336,
+      "delta_2_1_5625": 51.74381510416667,
+      "delta_3_1_953": 64.02311197916667
+    },
+    "object_errors": [
+      {
+        "det_dist_ft": 2.6315789473684212,
+        "gt_dist_ft": 5.560175661859512,
+        "abs_error": 2.928596714491091,
+        "rel_error": 0.5267093870037315,
+        "label": "suitcase"
+      },
+      {
+        "det_dist_ft": 7.964601769911504,
+        "gt_dist_ft": 11.026558484220505,
+        "abs_error": 3.0619567143090007,
+        "rel_error": 0.277689246258549,
+        "label": "chair"
+      }
+    ],
+    "mean_object_abs_error_ft": 2.995276714400046,
+    "mean_object_rel_error": 0.4021993166311403
+  },
+  {
+    "idx": 469,
+    "category": "mixed",
+    "frame_shape": [
+      640,
+      480
+    ],
+    "num_detections": 1,
+    "metrics": {
+      "rmse_normalized": 80.85501861572266,
+      "mae_normalized": 71.23577117919922,
+      "delta_1_25": 14.349934895833332,
+      "delta_2_1_5625": 37.985026041666664,
+      "delta_3_1_953": 58.093098958333336
+    },
+    "object_errors": [
+      {
+        "det_dist_ft": 3.3962264150943398,
+        "gt_dist_ft": 9.806148650112153,
+        "abs_error": 6.409922235017813,
+        "rel_error": 0.6536635802420253,
+        "label": "person"
+      }
+    ],
+    "mean_object_abs_error_ft": 6.409922235017813,
+    "mean_object_rel_error": 0.6536635802420253
+  },
+  {
+    "idx": 460,
+    "category": "mixed",
+    "frame_shape": [
+      640,
+      480
+    ],
+    "num_detections": 1,
+    "metrics": {
+      "rmse_normalized": 57.0650749206543,
+      "mae_normalized": 43.74485397338867,
+      "delta_1_25": 31.585286458333332,
+      "delta_2_1_5625": 53.51985677083333,
+      "delta_3_1_953": 71.52376302083333
+    },
+    "object_errors": [
+      {
+        "det_dist_ft": 7.100591715976331,
+        "gt_dist_ft": 7.737663252573014,
+        "abs_error": 0.6370715365966824,
+        "rel_error": 0.08233384108371947,
+        "label": "microwave"
+      }
+    ],
+    "mean_object_abs_error_ft": 0.6370715365966824,
+    "mean_object_rel_error": 0.08233384108371947
+  },
+  {
+    "idx": 235,
+    "category": "mixed",
+    "frame_shape": [
+      640,
+      480
+    ],
+    "num_detections": 0,
+    "metrics": {
+      "rmse_normalized": 71.9576416015625,
+      "mae_normalized": 56.45490264892578,
+      "delta_1_25": 25.734049479166664,
+      "delta_2_1_5625": 52.776041666666664,
+      "delta_3_1_953": 59.505859375
+    },
+    "object_errors": [],
+    "mean_object_abs_error_ft": null,
+    "mean_object_rel_error": null
+  },
+  {
+    "idx": 526,
+    "category": "mixed",
+    "frame_shape": [
+      640,
+      480
+    ],
+    "num_detections": 3,
+    "metrics": {
+      "rmse_normalized": 87.27465057373047,
+      "mae_normalized": 71.781005859375,
+      "delta_1_25": 15.9658203125,
+      "delta_2_1_5625": 29.392578125,
+      "delta_3_1_953": 46.67513020833333
+    },
+    "object_errors": [
+      {
+        "det_dist_ft": 3.474903474903475,
+        "gt_dist_ft": 10.163444871807098,
+        "abs_error": 6.688541396903623,
+        "rel_error": 0.6580978675308519,
+        "label": "suitcase"
+      },
+      {
+        "det_dist_ft": 4.090909090909091,
+        "gt_dist_ft": 7.73131246351242,
+        "abs_error": 3.6404033726033296,
+        "rel_error": 0.47086486153341345,
+        "label": "tie"
+      },
+      {
+        "det_dist_ft": 4.545454545454546,
+        "gt_dist_ft": 6.930865862503052,
+        "abs_error": 2.385411317048506,
+        "rel_error": 0.34417219498560964,
+        "label": "person"
+      }
+    ],
+    "mean_object_abs_error_ft": 4.238118695518486,
+    "mean_object_rel_error": 0.49104497468329167
+  },
+  {
+    "idx": 1411,
+    "category": "mixed",
+    "frame_shape": [
+      640,
+      480
+    ],
+    "num_detections": 0,
+    "metrics": {
+      "rmse_normalized": 68.00753021240234,
+      "mae_normalized": 52.59922790527344,
+      "delta_1_25": 16.54296875,
+      "delta_2_1_5625": 32.179361979166664,
+      "delta_3_1_953": 46.17578125
+    },
+    "object_errors": [],
+    "mean_object_abs_error_ft": null,
+    "mean_object_rel_error": null
+  },
+  {
+    "idx": 873,
+    "category": "mixed",
+    "frame_shape": [
+      640,
+      480
+    ],
+    "num_detections": 3,
+    "metrics": {
+      "rmse_normalized": 75.20757293701172,
+      "mae_normalized": 62.51659393310547,
+      "delta_1_25": 12.148763020833334,
+      "delta_2_1_5625": 31.556640625,
+      "delta_3_1_953": 45.8623046875
+    },
+    "object_errors": [
+      {
+        "det_dist_ft": 8.108108108108109,
+        "gt_dist_ft": 4.1240807035732265,
+        "abs_error": 3.9840274045348822,
+        "rel_error": 0.9660401167908771,
+        "label": "oven"
+      },
+      {
+        "det_dist_ft": 10.204081632653061,
+        "gt_dist_ft": 4.135572197856903,
+        "abs_error": 6.068509434796158,
+        "rel_error": 1.4673929372919479,
+        "label": "refrigerator"
+      },
+      {
+        "det_dist_ft": 12.295081967213115,
+        "gt_dist_ft": 3.5403908588409423,
+        "abs_error": 8.754691108372173,
+        "rel_error": 2.472803556847476,
+        "label": "refrigerator"
+      }
+    ],
+    "mean_object_abs_error_ft": 6.269075982567737,
+    "mean_object_rel_error": 1.6354122036434335
+  },
+  {
+    "idx": 1037,
+    "category": "mixed",
+    "frame_shape": [
+      640,
+      480
+    ],
+    "num_detections": 3,
+    "metrics": {
+      "rmse_normalized": 51.42378234863281,
+      "mae_normalized": 42.15630340576172,
+      "delta_1_25": 23.703450520833332,
+      "delta_2_1_5625": 37.40690104166667,
+      "delta_3_1_953": 55.372721354166664
+    },
+    "object_errors": [
+      {
+        "det_dist_ft": 5.825242718446602,
+        "gt_dist_ft": 7.054849785308837,
+        "abs_error": 1.2296070668622354,
+        "rel_error": 0.17429245189923026,
+        "label": "handbag"
+      },
+      {
+        "det_dist_ft": 9.97229916897507,
+        "gt_dist_ft": 8.388089964046479,
+        "abs_error": 1.584209204928591,
+        "rel_error": 0.1888641170658542,
+        "label": "couch"
+      },
+      {
+        "det_dist_ft": 126.58227848101266,
+        "gt_dist_ft": 7.038151097679138,
+        "abs_error": 119.54412738333353,
+        "rel_error": 16.985160694085376,
+        "label": "airplane"
+      }
+    ],
+    "mean_object_abs_error_ft": 40.785981218374786,
+    "mean_object_rel_error": 5.78277242101682
+  }
+]

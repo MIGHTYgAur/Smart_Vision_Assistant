@@ -1,0 +1,67 @@
+# Vision Assistant
+
+Vision Assistant started as a depth-estimation and evaluation project, but the current implementation is a broader real-time vision assistant for visually impaired users. It combines object detection, motion awareness, free-space estimation, and audio signaling across a React PWA client, a FastAPI backend, and the original Streamlit workflow.
+
+## Current Features
+
+- Motion-aware object detection with distance, direction, and threat scoring.
+- Free-space / path-status estimation for left, center, and right navigation cues.
+- Audio signaling through priority-based TTS alerts for danger, scenario, and navigation updates.
+- React PWA frontend for browser and phone use.
+- FastAPI server with `/infer` and `/ws/infer` endpoints.
+- Continuous WebSocket live inference for low-latency updates.
+- Client-side bounding box drawing and result cards.
+- Streamlit app for the original dashboard-style workflow.
+- Rear-camera support, mobile permission handling, and ngrok HTTPS tunneling for phone testing (To be completed).
+- Validation scripts and reports for NYU v2 depth and MOT17 motion experiments.
+
+## Repository Layout
+
+```text
+vision-assistant/
+├── client/        # React PWA app
+├── server/        # FastAPI backend
+├── scripts/       # Dataset, validation, and helper scripts
+├── src/           # Core detector, audio, and Streamlit app code
+├── datasets/      # Local datasets used for research/evaluation
+├── results/       # Saved validation outputs and reports
+└── weights/       # YOLO / model weights
+```
+
+## How to Run
+
+### Backend
+
+```bash
+uvicorn server.main:app --reload --host 0.0.0.0 --port 8000
+```
+
+### Frontend
+
+```bash
+cd client
+npm install
+npm run dev
+```
+
+### Streamlit App
+
+```bash
+python -m streamlit run src/streamlit_app.py
+```
+
+## Research and Validation Work
+
+The project also includes the scripts and outputs used to test the implementation against public datasets and edge cases. The goal was depth-estimation research first, then building it into a practical vision assistant with motion and alert logic:
+
+- NYU v2 depth evaluation with focal-length experiments.
+- MOT17 motion evaluation for movement-aware behavior.
+- Reproducible 100-sample NYU splits for comparing runs.
+- Separate JSON reports and summarized validation tables.
+- Mobile camera and IP-stream experiments for phone use.
+
+## Notes
+
+- The datasets used are to be installed and used locally, add them to the datasets folder.
+- For phone testing, HTTPS access is usually required, so ngrok is used as a temporary tunnel.
+- The repo contains both the original Streamlit workflow and the newer client/server architecture.

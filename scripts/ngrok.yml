@@ -1,0 +1,13 @@
+version: "3"
+
+# Run: ngrok start --all --config scripts/ngrok.yml
+# Note: Configure your ngrok authtoken once with:
+# ngrok config add-authtoken <YOUR_TOKEN>
+
+tunnels:
+  frontend:
+    proto: http
+    addr: 5173
+  backend:
+    proto: http
+    addr: 8000
