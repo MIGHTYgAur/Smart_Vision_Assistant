@@ -2,11 +2,20 @@
 
 Vision Assistant started as a depth-estimation and evaluation project, but the current implementation is a broader real-time vision assistant for visually impaired users. It combines object detection, motion awareness, free-space estimation, and audio signaling across a React PWA client, a FastAPI backend, and the original Streamlit workflow.
 
+## Architecture
+The process of processing frames involves the use of three parallel
+engines that include YOLO, MiDaS, and LK Optical Flow. These results
+are combined to generate ThreatScore, free space, and motion scenario
+information, which are then fed into the confidence-weighted audio engine
+
+![System Overview](/docs/architecture.png)
+
 ## Current Features
 
 - Motion-aware object detection with distance, direction, and threat scoring.
 - Free-space / path-status estimation for left, center, and right navigation cues.
 - Audio signaling through priority-based TTS alerts for danger, scenario, and navigation updates.
+- Custom mapping of COCO 80 classes to estimated Indian standard estimate (width in Feets)
 - React PWA frontend for browser and phone use.
 - FastAPI server with `/infer` and `/ws/infer` endpoints.
 - Continuous WebSocket live inference for low-latency updates.
@@ -58,7 +67,7 @@ The project also includes the scripts and outputs used to test the implementatio
 - MOT17 motion evaluation for movement-aware behavior.
 - Reproducible 100-sample NYU splits for comparing runs.
 - Separate JSON reports and summarized validation tables.
-- Mobile camera and IP-stream experiments for phone use.
+- Mobile camera and IP-stream experiments for phone use (upcoming).
 
 ## Notes
 
