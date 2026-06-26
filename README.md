@@ -1,11 +1,15 @@
 # Vision Assistant
+Existing assistive navigation technology for the visually impaired primarily relies on either simple obstacle detection or depth-only estimation, failing to provide the contextual, directional, and velocity-aware information necessary for safe, independent navigation in dynamic urban environments. 
 
-Vision Assistant started as a depth-estimation and evaluation project, but the current implementation is a broader real-time vision assistant for visually impaired users. It combines object detection, motion awareness, free-space estimation, and audio signaling across a React PWA client, a FastAPI backend, and the original Streamlit workflow.
+**Vision Assistant** started as a depth-estimation and evaluation project, but the current implementation is a broader real-time vision assistant for visually impaired users. It combines object detection, motion awareness, free-space estimation, and audio signaling across a React PWA client, a FastAPI backend, and the original Streamlit workflow.
 
 ## Architecture
 The process of processing frames involves the use of three parallel
-engines that include YOLO, MiDaS, and LK Optical Flow. These results
-are combined to generate ThreatScore, free space, and motion scenario
+engines that include:
+YOLOv8 object detection, MiDaS single-image
+depth estimation, and Lucas-Kanade (LK) sparse optical flow. 
+
+These results are combined to generate ThreatScore, free space, and motion scenario
 information, which are then fed into the confidence-weighted audio engine
 
 ![System Overview](/docs/architecture.png)
